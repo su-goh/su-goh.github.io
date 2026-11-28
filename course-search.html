@@ -9,7 +9,8 @@
 
 	<link rel="stylesheet" href="css/style.css">
 
-	<script src="script/script.js" defer></script>
+	<script src="script/components.js" defer></script>
+    <script src="script/script.js" defer></script>
 
 	<script async src="https://www.googletagmanager.com/gtag/js?id=G-YPZRY4D8M0"></script>
 	<script>
@@ -21,22 +22,7 @@
   </head>
 
   <body>
-    <header>
-        <nav class="navbar">
-            <a href="./index.html" id="nav-logo"><b>Sunanda's Portfolio</b></a>
-            <div class="nav-links">
-                <button class="hbg-menu" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="menu-list">
-                    <img src="./images/icons/hamburger_button_menu_icon_155296.svg" alt="Menu" aria-hidden="true">
-                </button>
-                <ul id="menu-list">
-                    <li><a href="./index.html#about">About Me</a></li>
-                    <li><a href="./index.html#youtube-projects">YouTube</a></li>
-                    <li><a href="./index.html#portfolio">Portfolio</a></li>
-                    <li><a href="./index.html#contact">Contact</a></li>
-                </ul>
-            </div>
-        </nav>
-    </header>
+    <site-header></site-header>
 
     <div class="scroll-indicator">
 		<div class="progress-container">
@@ -282,41 +268,6 @@
                 <p>Once again, the final version of the application can be accessed <a href="https://su-goh.github.io/CourseScheduler/" target="_blank" rel="noopener noreferrer">here</a>.</p>
             </section>
 
-        </div> <section class="contact-section" id="contact">
-            <div class="section-header">
-                <h2 class="fade">Connect with me!<br>👋👋👋</h2>
-                <br>
-                <div class="d-flex align-items-center justify-content-center">
-                    <p id="contact-desc">Open to any job and collaboration opportunities, or even a coffee chat! Feel free to connect with me with any of the options below.</p>
-                </div>
-            </div>
-            <div class="contact-bar">
-                 <div class="expand-icon">
-                    <a href="mailto:sgoh4@wisc.edu" target="_blank" rel="noopener noreferrer">
-                        <img class="contact-icon" src="images/icons/mail-142.svg" alt="Email" loading="lazy">
-                        <span class="link-text">sgoh4@wisc.edu</span>
-                    </a>
-                </div>
-                <div class="expand-icon">
-                    <a href="https://www.linkedin.com/in/sunandagoh/" target="_blank" rel="noopener noreferrer">
-                        <img class="contact-icon" src="images/icons/linkedin.svg" alt="LinkedIn" loading="lazy">
-                        <span class="link-text">Sunanda Xi Yue Goh</span>
-                    </a>
-                </div>
-                <div class="expand-icon">
-                    <a href="https://github.com/su-goh" target="_blank" rel="noopener noreferrer">
-                        <img class="contact-icon" src="images/icons/github-logo.svg" alt="GitHub" loading="lazy">
-                        <span class="link-text">Github su-goh</span>
-                    </a>
-                </div>
-            </div>
-        </section> </main> <footer class="footer">
-        <div class="footer-lic">
-            <a href="https://icons8.com/" target="_blank" rel="noopener noreferrer"><b>Icons by Icons8</b></a>
-        </div>
-        <div class="footer-lic">
-            <a href="./license.html"><b>Credits</b></a>
-        </div>
-    </footer>
+        </div> <site-contact></site-contact> </main> <site-footer></site-footer>
   </body>
 </html>

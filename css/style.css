@@ -87,13 +87,16 @@ b, strong {
     font-weight: bold;
 }
 
+site-header,
+site-contact,
+site-footer {
+    display: block;
+}
+
 /* ============================================= */
 /* Utility & Shared Component Classes            */
 /* ============================================= */
 
-.d-flex { display: flex; }
-.align-items-center { align-items: center; }
-.justify-content-center { justify-content: center; }
 .rounded-circle { border-radius: 50%; }
 .bold-text { font-weight: bold; }
 
