@@ -92,7 +92,6 @@ b, strong {
 /* ============================================= */
 
 .d-flex { display: flex; }
-.flex-column { flex-direction: column; }
 .align-items-center { align-items: center; }
 .justify-content-center { justify-content: center; }
 .rounded-circle { border-radius: 50%; }
@@ -314,14 +313,6 @@ b, strong {
     font-size: 1.1rem;
     transition: background-color 0.3s ease, border-color 0.3s ease;
     margin-top: 30px;
-}
-
-.resume-button p {
-    text-decoration: none;
-    color: var(--color-bg);
-    font-weight: bold;
-    margin: 0;
-    font-size: 1.1rem;
 }
 
 .resume-button:hover {
@@ -559,19 +550,6 @@ b, strong {
     background-color: var(--color-bg);
     border-color: var(--color-bg);
     color: var(--color-dark-surface);
-}
-
-.card-button:hover p {
-    color: var(--color-dark-surface);
-}
-
-.card-button p {
-    font-weight: bold;
-    font-size: 1.1rem;
-    text-decoration: none;
-    color: var(--color-bg);
-    margin: 0;
-    transition: color 0.3s ease;
 }
 
 /* ============================================= */
