@@ -7,12 +7,10 @@
     <meta name="description" content="Project showcasing the iterative design process for a Meal & Fitness Tracking App using paper prototypes, Adobe XD, and React Native.">
     <meta name="robots" content="noindex">
 
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-+0n0xVW2eSR5OomGNYDnhzAbDsOXxcvSN1TPprVMTNDbiYZCxYbOOl7+AMvyTG2x" crossorigin="anonymous">
 	<link rel="stylesheet" href="css/style.css">
 
-    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-	<script type="text/javascript" src="script/script.js"></script>
+	<script src="script/components.js" defer></script>
+    <script src="script/script.js" defer></script>
 
 	<script async src="https://www.googletagmanager.com/gtag/js?id=G-YPZRY4D8M0"></script>
 	<script>
@@ -24,22 +22,7 @@
   </head>
 
 <body>
-    <header>
-        <nav class="navbar">
-            <a href="./index.html" id="nav-logo"><b>Sunanda's Portfolio</b></a>
-            <div class="nav-links">
-                <button class="hbg-menu" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="menu-list">
-                    <img src="./images/icons/hamburger_button_menu_icon_155296.svg" alt="Menu" aria-hidden="true">
-                </button>
-                <ul id="menu-list">
-                    <li><a href="./index.html#about">About Me</a></li>
-                    <li><a href="./index.html#youtube-projects">YouTube</a></li>
-                    <li><a href="./index.html#portfolio">Portfolio</a></li>
-                    <li><a href="./index.html#contact">Contact</a></li>
-                </ul>
-            </div>
-        </nav>
-    </header>
+    <site-header></site-header>
 
     <div class="scroll-indicator">
 		<div class="progress-container">
@@ -50,8 +33,8 @@
     <main>
         <section aria-labelledby="page-title" class="portfolio-headings">
             <h1 id="page-title" class="portfolio-title">Meal & Fitness Tracking App</h1>
-            <h5 style="margin-bottom: 50px">Practicing iterative design process</h5>
-            <img class="rounded-corners portfolio-main-img" src="images/wiscFit3_thumbnail.png" alt="Fitness tracker app mockup showing dashboard on phone screens">
+            <h5>Practicing iterative design process</h5>
+            <img class="rounded-corners portfolio-main-img" src="images/wiscFit3_thumbnail.webp" alt="Fitness tracker app mockup showing dashboard on phone screens">
         </section>
 
         <div class="portfolio-body">
@@ -65,16 +48,16 @@
 
             <section aria-labelledby="paper-prototyping-heading">
                 <h2 id="paper-prototyping-heading" class="portfolio-section-title"><b>02/</b> Paper Prototyping</h2>
-                 <img class="portfolio-pic img-rounded-only" style="margin-bottom: 30px;" src="images/fitness/paper_overview.jpg" alt="Overview sketch of paper prototype components">
+                 <img class="portfolio-pic img-rounded-only mb-md" src="images/fitness/paper_overview.webp" alt="Overview sketch of paper prototype components" loading="lazy">
                 <p>I started by drawing out quick <b>sketches</b> of the possible components. The paper prototype allowed me to think about the interactions of the users with the
                 system. However, the functionality of the app is pre-defined based on assignment requirements.</p>
 
                 <div class="row-pics">
-                    <img src="images/fitness/1.jpg" style="width: 33%;" alt="Paper prototype sketch of the main screen" class="img-rounded-only"> <img src="images/fitness/2.jpg" style="width: 66%;" alt="Paper prototype sketch of the statistics screen" class="img-rounded-only"> </div>
+                    <img src="images/fitness/1.webp" alt="Paper prototype sketch of the main screen" class="img-rounded-only img-w-33" loading="lazy"> <img src="images/fitness/2.jpg" alt="Paper prototype sketch of the statistics screen" class="img-rounded-only img-w-66" loading="lazy"> </div>
 
-                <div class="row-pics" style="margin-bottom: 30px;">
-                    <img src="images/fitness/3.jpg" style="width: 33%;" alt="Paper prototype sketch of add food pop-up" class="img-rounded-only"> <img src="images/fitness/4.jpg" style="width: 33%;" alt="Paper prototype sketch of add exercise pop-up" class="img-rounded-only"> <img src="images/fitness/5.jpg" style="width: 33%;" alt="Paper prototype sketch comparing two layout possibilities for the main screen" class="img-rounded-only"> </div>
-                 <img class="portfolio-pic img-rounded-only" src="images/fitness/final.jpg" alt="A collage snapshot of various paper prototypes created">
+                <div class="row-pics mb-md">
+                    <img src="images/fitness/3.webp" alt="Paper prototype sketch of add food pop-up" class="img-rounded-only img-w-33" loading="lazy"> <img src="images/fitness/4.jpg" alt="Paper prototype sketch of add exercise pop-up" class="img-rounded-only img-w-33" loading="lazy"> <img src="images/fitness/5.jpg" alt="Paper prototype sketch comparing two layout possibilities for the main screen" class="img-rounded-only img-w-33" loading="lazy"> </div>
+                 <img class="portfolio-pic img-rounded-only" src="images/fitness/final.jpg" alt="A collage snapshot of various paper prototypes created" loading="lazy">
             </section>
 
             <section aria-labelledby="static-prototype-heading">
@@ -82,8 +65,8 @@
                 <p>After defining the structural and navigational components of the application, I then move on to design the <b>hi-fi static prototype</b>
                 using <b>Adobe XD</b>.</p>
 
-                 <img class="portfolio-pic img-rounded-only" src="images/fitness/static_1.png" alt="High-fidelity static prototype screens created in Adobe XD - Set 1">
-                <img class="portfolio-pic img-rounded-only" src="images/fitness/static_2.png" alt="High-fidelity static prototype screens created in Adobe XD - Set 2">
+                 <img class="portfolio-pic img-rounded-only" src="images/fitness/static_1.webp" alt="High-fidelity static prototype screens created in Adobe XD - Set 1" loading="lazy">
+                <img class="portfolio-pic img-rounded-only" src="images/fitness/static_2.webp" alt="High-fidelity static prototype screens created in Adobe XD - Set 2" loading="lazy">
             </section>
 
             <section aria-labelledby="interactive-prototype-heading">
@@ -91,7 +74,7 @@
                 <p>To <b>stimulate the experience</b> the users might be having, I continue to add interactions to the static prototype
                     to create an interactive prototype that could be used for usability testing.
                 </p>
-                 <img class="portfolio-pic img-rounded-only" src="images/fitness/adobexd2_resized.png" alt="Screenshot of the interactive prototype connections in Adobe XD">
+                 <img class="portfolio-pic img-rounded-only" src="images/fitness/adobexd2_resized.webp" alt="Screenshot of the interactive prototype connections in Adobe XD" loading="lazy">
             </section>
 
             <section aria-labelledby="implementation-heading">
@@ -103,8 +86,8 @@
                 <p>
                 The API is provided to me. My responsibility is to design the component hierarchy and implement it using <b>React Native</b>.
                 </p>
-                 <img class="portfolio-pic img-rounded-only" src="images/fitness/i_0.png" alt="Screenshot of the final implemented app screen in React Native - View 1">
-                 <img class="portfolio-pic img-rounded-only" src="images/fitness/i_1.png" alt="Screenshot of the final implemented app screen in React Native - View 2">
+                 <img class="portfolio-pic img-rounded-only" src="images/fitness/i_0.webp" alt="Screenshot of the final implemented app screen in React Native - View 1" loading="lazy">
+                 <img class="portfolio-pic img-rounded-only" src="images/fitness/i_1.webp" alt="Screenshot of the final implemented app screen in React Native - View 2" loading="lazy">
             </section>
 
             <section aria-labelledby="conclusion-heading">
@@ -121,41 +104,6 @@
                 If I have had more time, I would have tried to implement the design as closely as the prototype as possible.</p>
             </section>
 
-        </div> <section class="contact-section" id="contact">
-            <div class="section-header">
-                <h2 class="fade">Connect with me!<br>👋👋👋</h2>
-                <br>
-                <div class="d-flex align-items-center justify-content-center">
-                    <p id="contact-desc">Open to any job and collaboration opportunities, or even a coffee chat! Feel free to connect with me with any of the options below.</p>
-                </div>
-            </div>
-            <div class="contact-bar">
-                 <div class="expand-icon">
-                    <a href="mailto:sgoh4@wisc.edu" target="_blank">
-                        <img class="contact-icon" src="images/icons/mail-142.svg" alt="Email">
-                        <span class="link-text">sgoh4@wisc.edu</span>
-                    </a>
-                </div>
-                <div class="expand-icon">
-                    <a href="https://www.linkedin.com/in/sunandagoh/" target="_blank">
-                        <img class="contact-icon" src="images/icons/linkedin.svg" alt="LinkedIn">
-                        <span class="link-text">Sunanda Xi Yue Goh</span>
-                    </a>
-                </div>
-                <div class="expand-icon">
-                    <a href="https://github.com/su-goh" target="_blank">
-                        <img class="contact-icon" src="images/icons/github-logo.svg" alt="GitHub">
-                        <span class="link-text">Github su-goh</span>
-                    </a>
-                </div>
-            </div>
-        </section> </main> <footer class="footer">
-        <div class="footer-lic">
-            <a href="https://icons8.com/" target="_blank" rel="noopener noreferrer"><b>Icons by Icons8</b></a>
-        </div>
-        <div class="footer-lic">
-            <a href="./license.html"><b>Credits</b></a>
-        </div>
-    </footer> <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-gtEjrD/SeCtmISkJkNUaaKMoLD0//ElJ19smozuHV6z3Iehds+3Ulb9Bn9Plx0x4" crossorigin="anonymous"></script>
+        </div> <site-contact></site-contact> </main> <site-footer></site-footer>
 </body>
 </html>

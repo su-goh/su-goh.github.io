@@ -7,12 +7,10 @@
     <meta name="description" content="Sunanda Goh's personal portfolio website showcasing software engineering projects and experience.">
     <meta name="robots" content="noindex">
 
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-+0n0xVW2eSR5OomGNYDnhzAbDsOXxcvSN1TPprVMTNDbiYZCxYbOOl7+AMvyTG2x" crossorigin="anonymous">
 	<link rel="stylesheet" href="css/style.css">
 
-    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-	<script type="text/javascript" src="script/script.js"></script>
+	<script src="script/components.js" defer></script>
+    <script src="script/script.js" defer></script>
 
 	<script async src="https://www.googletagmanager.com/gtag/js?id=G-YPZRY4D8M0"></script>
 	<script>
@@ -25,58 +23,40 @@
 
   <body>
 
-    <header>
-        <nav class="navbar">
-            <a href="./index.html" id="nav-logo"><b>Sunanda's Portfolio</b></a>
-
-            <div class="nav-links">
-                <button class="hbg-menu" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="menu-list">
-                    <img src="./images/icons/hamburger_button_menu_icon_155296.svg" alt="Menu" aria-hidden="true">
-                </button>
-                <ul id="menu-list">
-                    <li><a href="#about">About Me</a></li>
-                    <li><a href="#youtube-projects">YouTube</a></li>
-                    <li><a href="#portfolio">Portfolio</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </div>
-        </nav>
-    </header>
+    <site-header home></site-header>
 
     <main>
 
-        <section class="intro white-section d-flex align-items-center flex-column">
+        <section class="intro white-section">
             <div>
-                <img src="images/pp.png" class="img-responsive rounded-circle" id="pp" alt="Profile Picture of Sunanda Goh">
+                <img src="images/pp.webp" class="rounded-circle" id="pp" alt="Profile Picture of Sunanda Goh">
             </div>
             <div id="intro-text">
                 <h3><b>Hi I'm Sunanda 👋</b></h3>
-                <h1 class="gradient-text"><b>Building impactful features for music artists and fans on YouTube</b></h1>
+                <h1><b>Building impactful features for music artists and fans on YouTube</b></h1>
                 <br>
                 <h5><b>Software Engineer</b> at <b>Google</b>. Connecting artists and fans.</h5>
             </div>
 
             <div class="contact-bar" id="top-contact-bar">
                 <div class="expand-icon">
-                    <a href="mailto:sgoh4@wisc.edu" target="_blank">
+                    <a href="mailto:sgoh4@wisc.edu" target="_blank" rel="noopener noreferrer">
                         <img class="contact-icon" src="images/icons/mail-142.svg" alt="Email">
                         <span class="link-text">sgoh4@wisc.edu</span> </a>
                 </div>
                 <div class="expand-icon">
-                    <a href="https://www.linkedin.com/in/sunandagoh/" target="_blank">
+                    <a href="https://www.linkedin.com/in/sunandagoh/" target="_blank" rel="noopener noreferrer">
                         <img class="contact-icon" src="images/icons/linkedin.svg" alt="LinkedIn">
                         <span class="link-text">Sunanda Xi Yue Goh</span> </a>
                 </div>
                 <div class="expand-icon">
-                    <a href="https://github.com/su-goh" target="_blank">
+                    <a href="https://github.com/su-goh" target="_blank" rel="noopener noreferrer">
                         <img class="contact-icon" src="images/icons/github-logo.svg" alt="GitHub">
                         <span class="link-text">Github su-goh</span> </a>
                 </div>
             </div>
 
-            <button class="resume-button d-flex justify-content-center align-items-center" onclick="window.open('./sunanda_resume.pdf','_blank')">
-                <p>View Resume</p>
-            </button>
+            <a class="resume-button" href="./sunanda_resume.pdf" target="_blank" rel="noopener noreferrer">View Resume</a>
 
         </section> <section class="blue-section" id="about">
             <div class="section-header">
@@ -84,9 +64,9 @@
             </div>
 
             <div class="info-cards-container">
-                <div class="info-card fade" id="info-card-1">
+                <div class="info-card fade">
                     <div class="info-card-title">
-                        <img style="height: 50px; margin-bottom: 10px;" src="https://cdn.icon-icons.com/icons2/2351/PNG/512/logo_google_icon_143197.png" alt="Google logo"/>
+                        <img class="info-card-icon--sm" src="https://cdn.icon-icons.com/icons2/2351/PNG/512/logo_google_icon_143197.png" alt="Google logo" loading="lazy"/>
                         <p class="title-type">Experiences | Full-time</p>
                         <h3 class="title-headings">Google LLC</h3>
                         <p class="title-role">Software Engineer</p>
@@ -97,9 +77,9 @@
                     </div>
                 </div>
 
-                <div class="info-card fade" id="info-card-2">
+                <div class="info-card fade">
                     <div class="info-card-title">
-                        <img style="height: 75px; margin-bottom: 10px;" src="https://img.icons8.com/bubbles/100/000000/business.png" alt="Briefcase icon"/>
+                        <img class="info-card-icon" src="https://img.icons8.com/bubbles/100/000000/business.png" alt="Briefcase icon" loading="lazy"/>
                         <p class="title-type">Experiences | Internship</p>
                         <h3 class="title-headings">Expedia Group Inc.</h3>
                         <p class="title-role">Software Engineer Intern</p>
@@ -112,9 +92,9 @@
                     </div>
                 </div>
 
-                <div class="info-card fade" id="info-card-3">
+                <div class="info-card fade">
                     <div class="info-card-title">
-                        <img style="height: 75px; margin-bottom: 10px;" src="https://img.icons8.com/bubbles/100/000000/education.png" alt="Graduation cap icon"/>
+                        <img class="info-card-icon" src="https://img.icons8.com/bubbles/100/000000/education.png" alt="Graduation cap icon" loading="lazy"/>
                         <p class="title-type">Education</p>
                         <h3 class="title-headings">University of Wisconsin-Madison</h3>
                     </div>
@@ -125,9 +105,9 @@
                     </div>
                 </div>
 
-                <div class="info-card fade" id="info-card-4">
+                <div class="info-card fade">
                     <div class="info-card-title">
-                         <img style="height: 75px; margin-bottom: 10px;" src="https://img.icons8.com/bubbles/100/000000/business.png" alt="Briefcase icon"/>
+                         <img class="info-card-icon" src="https://img.icons8.com/bubbles/100/000000/business.png" alt="Briefcase icon" loading="lazy"/>
                         <p class="title-type">Experiences | Part-time</p>
                         <h3 class="title-headings">University of Wisconsin-Madison</h3>
                         <p class="title-role">Peer Mentor</p>
@@ -149,29 +129,29 @@
 
 
                         <div class="yt-effect-card">
-                            <img src="/images/notify_me.png" class="yt-effect-card-image clickable-yt-img" alt="Notify Me with Music Preview on YouTube">
+                            <img src="./images/notify_me.webp" class="yt-effect-card-image clickable-yt-img" alt="Notify Me with Music Preview on YouTube" loading="lazy">
                             <div class="yt-effect-card-content">
                                 <h4 class="yt-effect-card-title">Notify-Me with Music Preview</h4>
                                 <p class="yt-effect-card-description">Display a dynamic button on the Shorts allowing fans to subscribe to the release of the full length track of the music preview the Short is remixing.</p>
-                                <a href="/notify.html" class="yt-effect-card-button">Learn More</a>
+                                <a href="./notify.html" class="yt-effect-card-button">Learn More</a>
                             </div>
                        </div>
 
                         <div class="yt-effect-card">
-                             <img src="/images/popular_sounds_thumbnail.png" class="yt-effect-card-image clickable-yt-img" alt="Popular Sounds from Shorts shelf on YouTube Official Artist Channels">
+                             <img src="./images/popular_sounds_thumbnail.webp" class="yt-effect-card-image clickable-yt-img" alt="Popular Sounds from Shorts shelf on YouTube Official Artist Channels" loading="lazy">
                              <div class="yt-effect-card-content">
                                  <h4 class="yt-effect-card-title">Popular Sounds from Shorts on OAC</h4>
                                  <p class="yt-effect-card-description">A new shelf on Official Artist Channels showing the most popular tracks on Shorts, enhancing music discovery and artist visibility.</p>
-                                 <a href="/popular-sounds.html" class="yt-effect-card-button">Learn More</a>
+                                 <a href="./popular-sounds.html" class="yt-effect-card-button">Learn More</a>
                              </div>
                         </div>
 
                         <div class="yt-effect-card">
-                             <img src="/images/oac_badge.png" class="yt-effect-card-image clickable-yt-img" alt="YouTube Official Artist Channel badge">
+                             <img src="./images/oac_badge.webp" class="yt-effect-card-image clickable-yt-img" alt="YouTube Official Artist Channel badge" loading="lazy">
                              <div class="yt-effect-card-content">
                                  <h4 class="yt-effect-card-title">Music Artist Badges on Shorts</h4>
                                  <p class="yt-effect-card-description">Extending music artist verified badges on Shorts surfaces.</p>
-                                 <a href="/music-badge.html" class="yt-effect-card-button">Learn More</a>
+                                 <a href="./music-badge.html" class="yt-effect-card-button">Learn More</a>
                              </div>
                         </div>
 
@@ -181,44 +161,40 @@
             </div>
 
             <div id="project-div">
-                <article class="project-card fade-card odd-card" id="first-project-card">
-                    <div class="project-card-desc card-body">
-                        <h3 class="card-title">Meal Mangement App UX Case Study</h3>
+                <article class="project-card">
+                    <div class="project-card-desc">
+                        <h3 class="card-title">Meal Management App UX Case Study</h3>
                         <div class="project-type">
                             <span class="project-bubble bubble-UX">UI/UX</span>
                         </div>
                         <p class="card-text">Define product roadmap through UX research techniques - <b>Cultural Probe</b> and iterate the design process through <b>Heuristic Evaluation</b> and <b>Cognitive Walkthrough</b>.</p>
                         <div class="button-container">
-                            <button class="card-button" onclick="window.location.href='./eatsy.html'">
-                                <p>Read Case Study</p>
-                            </button>
+                            <a class="card-button" href="./eatsy.html">Read Case Study</a>
                         </div>
                     </div>
                     <div class="project-card-img-div">
-                        <img class="project-card-img" src="images/eatsy_thumbnail.png" alt="Eatsy App Mockup Thumbnail">
+                        <img class="project-card-img" src="images/eatsy_thumbnail.webp" alt="Eatsy App Mockup Thumbnail" loading="lazy">
                     </div>
                 </article>
 
-                <article class="project-card fade-card even-card">
-                    <div class="project-card-desc card-body">
+                <article class="project-card">
+                    <div class="project-card-desc">
                         <h3 class="card-title">Course Communication Web App UX Case Study</h3>
                         <div class="project-type">
                             <span class="project-bubble bubble-UX">UI/UX</span>
                         </div>
                         <p class="card-text">Redesign a course management web app by understanding users through <b>Contextual Inquiry</b>, build storyboards, wireframes & prototypes, and iterate the design process by performing <b>Usability Testing</b>.</p>
                         <div class="button-container">
-                            <button class="card-button" onclick="window.location.href='./query.html'">
-                                <p>Read Case Study</p>
-                            </button>
+                            <a class="card-button" href="./query.html">Read Case Study</a>
                         </div>
                     </div>
                      <div class="project-card-img-div">
-                        <img class="project-card-img" src="images/query_thumbnail.png" alt="Query App Mockup Thumbnail">
+                        <img class="project-card-img" src="images/query_thumbnail.webp" alt="Query App Mockup Thumbnail" loading="lazy">
                     </div>
                 </article>
 
-                <article class="project-card fade-card odd-card">
-                    <div class="project-card-desc card-body">
+                <article class="project-card">
+                    <div class="project-card-desc">
                         <h3 class="card-title">Meal Tracking App</h3>
                         <div class="project-type">
                             <span class="project-bubble bubble-react">React Native</span>
@@ -229,18 +205,16 @@
                             <li>Design the UI by building paper and hi-fi prototypes using <b>Adobe XD</b>.</li>
                         </ul>
                         <div class="button-container">
-                            <button class="card-button" onclick="window.location.href='./fitness-tracker.html'">
-                                <p>View Project</p>
-                            </button>
+                            <a class="card-button" href="./fitness-tracker.html">View Project</a>
                         </div>
                     </div>
                     <div class="project-card-img-div">
-                        <img class="project-card-img" src="images/wiscFit3_thumbnail.png" alt="Fitness Tracker App Mockup Thumbnail">
+                        <img class="project-card-img" src="images/wiscFit3_thumbnail.webp" alt="Fitness Tracker App Mockup Thumbnail" loading="lazy">
                     </div>
                 </article>
 
-                <article class="project-card fade-card even-card">
-                    <div class="project-card-desc card-body">
+                <article class="project-card">
+                    <div class="project-card-desc">
                         <h3 class="card-title">Shopping Assistant Chatbot</h3>
                         <div class="project-type">
                             <span class="project-bubble bubble-react">React.JS</span>
@@ -249,78 +223,38 @@
                         </div>
                         <p class="card-text">Designed and built a build-once-deploy-all chatbot that assists shoppers using <b>DialogFlow</b>, connected to the WiscShop website through Webhook written in <b>JavaScript</b>.</p>
                         <div class="button-container">
-                            <button class="card-button" onclick="window.location.href='./shopping-bot.html'">
-                                <p>View Project</p>
-                            </button>
+                            <a class="card-button" href="./shopping-bot.html">View Project</a>
                         </div>
                     </div>
                     <div class="project-card-img-div">
-                        <img class="project-card-img" src="images/bot2_thumbnail.png" alt="Shopping Bot Mockup Thumbnail">
+                        <img class="project-card-img" src="images/bot2_thumbnail.webp" alt="Shopping Bot Mockup Thumbnail" loading="lazy">
                     </div>
                 </article>
 
-                <article class="project-card fade-card odd-card" id="final-project-card">
-                    <div class="project-card-desc card-body">
+                <article class="project-card">
+                    <div class="project-card-desc">
                         <h3 class="card-title">Course Search App</h3>
                         <div class="project-type">
                             <span class="project-bubble bubble-react">React.JS</span>
                             <span class="project-bubble bubble-js">JavaScript</span>
                             <span class="project-bubble bubble-UX">UI/UX</span>
                         </div>
-                        <p class="card-text">Design and develop a course search mockup web app using <b>React.JS</b> and <b>RESTful API</b> and utlized <b>Heuristic Evaluation</b> to iterate the design process.</p>
+                        <p class="card-text">Design and develop a course search mockup web app using <b>React.JS</b> and <b>RESTful API</b> and utilized <b>Heuristic Evaluation</b> to iterate the design process.</p>
                         <div class="button-container">
-                            <button class="card-button" onclick="window.location.href='./course-search.html'">
-                                <p>View Project</p>
-                            </button>
+                            <a class="card-button" href="./course-search.html">View Project</a>
                         </div>
                     </div>
                     <div class="project-card-img-div">
-                        <img class="project-card-img" src="images/search_thumbnail.png" alt="Course Search App Mockup Thumbnail">
+                        <img class="project-card-img" src="images/search_thumbnail.webp" alt="Course Search App Mockup Thumbnail" loading="lazy">
                     </div>
                 </article>
-            </div> </section> <section class="contact-section" id="contact">
-            <div class="section-header">
-                <h2 class="fade">Connect with me!<br>👋👋👋</h2>
-                <br>
-                <div class="d-flex align-items-center justify-content-center">
-                    <p id="contact-desc">Open to any job and collaboration opportunities, or even a coffee chat! Feel free to connect with me with any of the options below.</p>
-                </div>
-            </div>
-            <div class="contact-bar">
-                 <div class="expand-icon">
-                    <a href="mailto:sgoh4@wisc.edu" target="_blank">
-                        <img class="contact-icon" src="images/icons/mail-142.svg" alt="Email">
-                        <span class="link-text">sgoh4@wisc.edu</span>
-                    </a>
-                </div>
-                <div class="expand-icon">
-                    <a href="https://www.linkedin.com/in/sunandagoh/" target="_blank">
-                        <img class="contact-icon" src="images/icons/linkedin.svg" alt="LinkedIn">
-                         <span class="link-text">Sunanda Xi Yue Goh</span>
-                    </a>
-                </div>
-                <div class="expand-icon">
-                    <a href="https://github.com/su-goh" target="_blank">
-                        <img class="contact-icon" src="images/icons/github-logo.svg" alt="GitHub">
-                         <span class="link-text">Github su-goh</span>
-                    </a>
-                </div>
-            </div>
-        </section> </main> <footer class="footer">
-        <div class="footer-lic">
-            <a href="https://icons8.com/" target="_blank" rel="noopener noreferrer"><b>Icons by Icons8</b></a>
-        </div>
-        <div class="footer-lic">
-            <a href="./license.html"><b>Credits</b></a>
-        </div>
-    </footer>
-
-    <div id="imageModal" class="modal">
-        <span class="close-modal" title="Close">&times;</span>
-        <img class="modal-content" id="modalImage" alt="Full size project image">
+            </div> </section> <site-contact></site-contact> </main> <site-footer></site-footer>
+    <div id="imageModal" class="modal" role="dialog" aria-modal="true" aria-label="Full size project image">
+        <button type="button" class="close-modal" aria-label="Close image modal">&times;</button>
+        <img class="modal-content" id="modalImage" alt="Full size project image" loading="lazy">
     </div>
 
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-gtEjrD/SeCtmISkJkNUaaKMoLD0//ElJ19smozuHV6z3Iehds+3Ulb9Bn9Plx0x4" crossorigin="anonymous"></script>
+
   </body>
 </html>

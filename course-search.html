@@ -7,12 +7,10 @@
 	<meta name="description" content="UX case study for designing and implementing a course search web application using React and heuristic evaluation.">
     <meta name="robots" content="noindex">
 
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-+0n0xVW2eSR5OomGNYDnhzAbDsOXxcvSN1TPprVMTNDbiYZCxYbOOl7+AMvyTG2x" crossorigin="anonymous">
 	<link rel="stylesheet" href="css/style.css">
 
-    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-	<script type="text/javascript" src="script/script.js"></script>
+	<script src="script/components.js" defer></script>
+    <script src="script/script.js" defer></script>
 
 	<script async src="https://www.googletagmanager.com/gtag/js?id=G-YPZRY4D8M0"></script>
 	<script>
@@ -24,22 +22,7 @@
   </head>
 
   <body>
-    <header>
-        <nav class="navbar">
-            <a href="./index.html" id="nav-logo"><b>Sunanda's Portfolio</b></a>
-            <div class="nav-links">
-                <button class="hbg-menu" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="menu-list">
-                    <img src="./images/icons/hamburger_button_menu_icon_155296.svg" alt="Menu" aria-hidden="true">
-                </button>
-                <ul id="menu-list">
-                    <li><a href="./index.html#about">About Me</a></li>
-                    <li><a href="./index.html#youtube-projects">YouTube</a></li>
-                    <li><a href="./index.html#portfolio">Portfolio</a></li>
-                    <li><a href="./index.html#contact">Contact</a></li>
-                </ul>
-            </div>
-        </nav>
-    </header>
+    <site-header></site-header>
 
     <div class="scroll-indicator">
 		<div class="progress-container">
@@ -50,8 +33,8 @@
     <main>
         <section aria-labelledby="page-title" class="portfolio-headings">
             <h1 id="page-title" class="portfolio-title">Course Search Mockup</h1>
-            <h5 style="margin-bottom: 50px">Designing and implementing a course search web application (empirical based)</h5>
-            <img class="rounded-corners portfolio-main-img" src="images/search_thumbnail.png" alt="Mockup of course search application interface on laptop and phone screens">
+            <h5>Designing and implementing a course search web application (empirical based)</h5>
+            <img class="rounded-corners portfolio-main-img" src="images/search_thumbnail.webp" alt="Mockup of course search application interface on laptop and phone screens">
         </section>
 
         <div class="portfolio-body">
@@ -75,27 +58,27 @@
                     improved.
                 </p>
 
-                <img class="portfolio-pic img-rounded-only" style="margin-bottom: 50px" src="images/scheduler/Layout_6.jpg" alt="Analysis of preliminary design structure showing component hierarchy">
-                <img class="portfolio-pic img-rounded-only" style="margin-bottom: 50px" src="images/scheduler/Layout_5.jpg" alt="Analysis of preliminary design layout showing screen flow">
-                <img class="portfolio-pic img-rounded-only" style="margin-bottom: 50px" src="images/scheduler/Layout_7.jpg" alt="Further analysis of preliminary design structure">
-                <img class="portfolio-pic img-rounded-only" style="margin-bottom: 50px" src="images/scheduler/Layout_8.jpg" alt="Further analysis of preliminary design layout">
+                <img class="portfolio-pic img-rounded-only mb-lg" src="images/scheduler/Layout_6.webp" alt="Analysis of preliminary design structure showing component hierarchy" loading="lazy">
+                <img class="portfolio-pic img-rounded-only mb-lg" src="images/scheduler/Layout_5.webp" alt="Analysis of preliminary design layout showing screen flow" loading="lazy">
+                <img class="portfolio-pic img-rounded-only mb-lg" src="images/scheduler/Layout_7.webp" alt="Further analysis of preliminary design structure" loading="lazy">
+                <img class="portfolio-pic img-rounded-only mb-lg" src="images/scheduler/Layout_8.webp" alt="Further analysis of preliminary design layout" loading="lazy">
 
-                <h3 class="portfolio-subtitle" style="font-weight: bold;">The navigational structural identified:</h3>
+                <h3 class="portfolio-subtitle">The navigational structural identified:</h3>
                 <div class="center-img">
-                    <img class="portfolio-pic img-rounded-only" style="margin-bottom: 50px; width: 60%;" src="images/scheduler/Layout_9.png" alt="Diagram showing navigation flow between different sections of the preliminary design">
+                    <img class="portfolio-pic img-rounded-only mb-lg img-w-60" src="images/scheduler/Layout_9.webp" alt="Diagram showing navigation flow between different sections of the preliminary design" loading="lazy">
                 </div>
 
-                <h3 class="portfolio-subtitle" style="font-weight: bold;">The results: </h3>
-                 <img class="portfolio-pic img-rounded-only" src="images/search-resize.png" alt="High-fidelity mockup of the redesigned course search interface using Adobe XD">
+                <h3 class="portfolio-subtitle">The results: </h3>
+                 <img class="portfolio-pic img-rounded-only" src="images/search-resize.png" alt="High-fidelity mockup of the redesigned course search interface using Adobe XD" loading="lazy">
                 <br> <br>
                 <p>The screenshot above is a high fidelity mock up using <b>Adobe XD</b>.</p>
                 <p>What is improved in this redesign? Let's reanalyze our design</p>
                 <div class="center-img">
-                     <img class="portfolio-pic overflow-pic img-rounded-only" src="images/scheduler/Layout_1.jpg" alt="Analysis of redesigned structure showing improved component hierarchy">
+                     <img class="portfolio-pic overflow-pic img-rounded-only" src="images/scheduler/Layout_1.webp" alt="Analysis of redesigned structure showing improved component hierarchy" loading="lazy">
                 </div>
                 <br> <br>
                 <div class="center-img">
-                     <img class="portfolio-pic overflow-pic img-rounded-only" src="images/scheduler/Layout_2.jpg" alt="Analysis of redesigned layout showing single page application flow">
+                     <img class="portfolio-pic overflow-pic img-rounded-only" src="images/scheduler/Layout_2.webp" alt="Analysis of redesigned layout showing single page application flow" loading="lazy">
                 </div>
                 <br> <br>
                 <p>The biggest improvement is the reduction in context switches. Instead of a tabbed design, I overhauled the design to a
@@ -114,13 +97,13 @@
                 <h3 class="portfolio-subtitle">1. Identify a focus</h3>
                 <p>In this part, I will be focusing the following components as part of the heuristic evaluation process.</p>
                 <p>a. Search bar</p>
-                 <img class="portfolio-pic img-rounded-only" src="images/scheduler/filter_before.png" alt="Screenshot of the search bar and filter components before heuristic evaluation">
+                 <img class="portfolio-pic img-rounded-only" src="images/scheduler/filter_before.webp" alt="Screenshot of the search bar and filter components before heuristic evaluation" loading="lazy">
                 <p><br>b. Course accordion</p>
-                 <img class="portfolio-pic img-rounded-only" src="images/scheduler/course_before.png" alt="Screenshot of the course details accordion before heuristic evaluation">
+                 <img class="portfolio-pic img-rounded-only" src="images/scheduler/course_before.webp" alt="Screenshot of the course details accordion before heuristic evaluation" loading="lazy">
                 <br>
                 <p><br>c. Cart</p>
                 <div class="center-img">
-                     <img class="portfolio-pic img-rounded-only" style="width: 30%;" src="images/scheduler/cart_before.png" alt="Screenshot of the course cart before heuristic evaluation">
+                     <img class="portfolio-pic img-rounded-only img-w-30" src="images/scheduler/cart_before.webp" alt="Screenshot of the course cart before heuristic evaluation" loading="lazy">
                 </div>
 
                 <h3 class="portfolio-subtitle">2. Identify violations</h3>
@@ -256,17 +239,17 @@
                 <p>From the results above, I chose 3 of the recommendations I have suggested above to implement.</p>
                 <p>a. Prompt notifications on course successfully added to the cart</p>
                 <div class="center-img">
-                     <img class="portfolio-pic img-rounded-only" style="width: 50%;"  src="images/scheduler/AddedToCart.png" alt="Screenshot showing 'Added to Cart' success notification">
+                     <img class="portfolio-pic img-rounded-only img-w-50" src="images/scheduler/AddedToCart.webp" alt="Screenshot showing 'Added to Cart' success notification" loading="lazy">
                 </div>
                 <br>
                 <p>b. Prompt notifications when user added a course in which they did not meet the pre-requisites required</p>
                 <div class="center-img">
-                     <img class="portfolio-pic img-rounded-only" style="width: 50%;"  src="images/scheduler/PrereqNotMet.png" alt="Screenshot showing 'Prerequisites not met' warning notification">
+                     <img class="portfolio-pic img-rounded-only img-w-50" src="images/scheduler/PrereqNotMet.webp" alt="Screenshot showing 'Prerequisites not met' warning notification" loading="lazy">
                 </div>
                 <br>
                 <p>c. Error message to notify users on no course associated with the search results</p>
                 <div class="center-img">
-                     <img class="portfolio-pic img-rounded-only" style="width: 100%;" src="images/scheduler/NoFound.png" alt="Screenshot showing 'No courses found' message when search yields no results">
+                     <img class="portfolio-pic img-rounded-only" src="images/scheduler/NoFound.webp" alt="Screenshot showing 'No courses found' message when search yields no results" loading="lazy">
                 </div>
             </section>
 
@@ -285,41 +268,6 @@
                 <p>Once again, the final version of the application can be accessed <a href="https://su-goh.github.io/CourseScheduler/" target="_blank" rel="noopener noreferrer">here</a>.</p>
             </section>
 
-        </div> <section class="contact-section" id="contact">
-            <div class="section-header">
-                <h2 class="fade">Connect with me!<br>👋👋👋</h2>
-                <br>
-                <div class="d-flex align-items-center justify-content-center">
-                    <p id="contact-desc">Open to any job and collaboration opportunities, or even a coffee chat! Feel free to connect with me with any of the options below.</p>
-                </div>
-            </div>
-            <div class="contact-bar">
-                 <div class="expand-icon">
-                    <a href="mailto:sgoh4@wisc.edu" target="_blank">
-                        <img class="contact-icon" src="images/icons/mail-142.svg" alt="Email">
-                        <span class="link-text">sgoh4@wisc.edu</span>
-                    </a>
-                </div>
-                <div class="expand-icon">
-                    <a href="https://www.linkedin.com/in/sunandagoh/" target="_blank">
-                        <img class="contact-icon" src="images/icons/linkedin.svg" alt="LinkedIn">
-                        <span class="link-text">Sunanda Xi Yue Goh</span>
-                    </a>
-                </div>
-                <div class="expand-icon">
-                    <a href="https://github.com/su-goh" target="_blank">
-                        <img class="contact-icon" src="images/icons/github-logo.svg" alt="GitHub">
-                        <span class="link-text">Github su-goh</span>
-                    </a>
-                </div>
-            </div>
-        </section> </main> <footer class="footer">
-        <div class="footer-lic">
-            <a href="https://icons8.com/" target="_blank" rel="noopener noreferrer"><b>Icons by Icons8</b></a>
-        </div>
-        <div class="footer-lic">
-            <a href="./license.html"><b>Credits</b></a>
-        </div>
-    </footer> <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-gtEjrD/SeCtmISkJkNUaaKMoLD0//ElJ19smozuHV6z3Iehds+3Ulb9Bn9Plx0x4" crossorigin="anonymous"></script>
+        </div> <site-contact></site-contact> </main> <site-footer></site-footer>
   </body>
 </html>

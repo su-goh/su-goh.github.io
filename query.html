@@ -6,12 +6,10 @@
         <meta name="description" content="UX case study redesigning a Piazza-like collaborative learning platform using contextual inquiry, affinity diagramming, and usability testing.">
         <meta name="robots" content="noindex">
 
-        <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-+0n0xVW2eSR5OomGNYDnhzAbDsOXxcvSN1TPprVMTNDbiYZCxYbOOl7+AMvyTG2x" crossorigin="anonymous">
         <link rel="stylesheet" href="css/style.css">
 
-        <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-        <script type="text/javascript" src="script/script.js"></script>
+        <script src="script/components.js" defer></script>
+    <script src="script/script.js" defer></script>
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-YPZRY4D8M0"></script>
         <script>
           window.dataLayer = window.dataLayer || [];
@@ -22,22 +20,7 @@
     </head>
 
     <body>
-        <header>
-            <nav class="navbar">
-                <a href="./index.html" id="nav-logo"><b>Sunanda's Portfolio</b></a>
-                <div class="nav-links">
-                    <button class="hbg-menu" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="menu-list">
-                        <img src="./images/icons/hamburger_button_menu_icon_155296.svg" alt="Menu" aria-hidden="true">
-                    </button>
-                    <ul id="menu-list">
-                        <li><a href="./index.html#about">About Me</a></li>
-                        <li><a href="./index.html#youtube-projects">YouTube</a></li>
-                        <li><a href="./index.html#portfolio">Portfolio</a></li>
-                        <li><a href="./index.html#contact">Contact</a></li>
-                    </ul>
-                </div>
-            </nav>
-        </header>
+        <site-header></site-header>
 
         <div class="scroll-indicator">
             <div class="progress-container">
@@ -48,8 +31,8 @@
         <main>
             <section aria-labelledby="page-title" class="portfolio-headings">
                 <h1 id="page-title" class="portfolio-title">Collaborative Learning Web App UX Case Study</h1>
-                <h5 style="margin-bottom: 50px">Designing an effective and satisfying collaborative learning platform for students and instructors</h5>
-                <img class="rounded-corners portfolio-main-img" src="images/query_thumbnail.png" alt="Query app mockup showing interface on laptop and phone screens">
+                <h5>Designing an effective and satisfying collaborative learning platform for students and instructors</h5>
+                <img class="rounded-corners portfolio-main-img" src="images/query_thumbnail.webp" alt="Query app mockup showing interface on laptop and phone screens">
             </section>
 
             <div class="portfolio-body">
@@ -58,7 +41,7 @@
                     <h2 id="overview-heading" class="portfolio-section-title"><b>01/</b> Overview</h2>
                     <p>Course communication application that allow instructors to <b>inform students about course logistics</b>, and allow students and instructors
                     to <b>discuss course topics</b> such as Piazza has becoming more relevant especially at the times of online instruction. </p>
-                    <img class="portfolio-pic img-rounded-only" src="images/query/piazza.png" alt="Screenshot of the original Piazza interface">
+                    <img class="portfolio-pic img-rounded-only" src="images/query/piazza.webp" alt="Screenshot of the original Piazza interface" loading="lazy">
                     <p>Piazza is a favorable application used by many students and instructors. However, the <b>current design implementation causes students to use it purely
                         based on their personal needs</b> rather than the good of the whole community. </p>
                     <p> In this project, we <b>aim to redesign Piazza's interaction model</b> and its' UI
@@ -81,25 +64,25 @@
                     <p>In this phase, we analyze the data we collected from context inquiry in couple of ways. First, we performed <b>Affinity Diagramming</b>
                     to discover hidden patterns in our data. After that, we built work models such as <b>Flow Model, Sequence Model, Artifact Model, Cultural Model & Physical Model.</b></p>
 
-                    <h3 class="portfolio-subtitle">Affinity Diagrams - Discovering patterns</h3> <p>After <b>clustering the post-it notes</b>, we <b>rank each category by severity</b>. <b style="color: red;">Red</b> represents categories that caused severe frustrations among the users, while
-                        <b style="color: green">green</b> represents categories that can be addressed if we have extra time.</p>
-                    <img class="portfolio-pic img-rounded-only" style="margin-bottom: 50px" src="images/query/affinity.png" alt="Affinity diagram with clustered notes from contextual inquiry">
+                    <h3 class="portfolio-subtitle">Affinity Diagrams - Discovering patterns</h3> <p>After <b>clustering the post-it notes</b>, we <b>rank each category by severity</b>. <b class="text-red">Red</b> represents categories that caused severe frustrations among the users, while
+                        <b class="text-green">green</b> represents categories that can be addressed if we have extra time.</p>
+                    <img class="portfolio-pic img-rounded-only mb-lg" src="images/query/affinity.webp" alt="Affinity diagram with clustered notes from contextual inquiry" loading="lazy">
 
                     <h3 class="portfolio-subtitle">Work Models</h3> <h4 class="bold-text">Flow Models</h4> <p>We found out that the flow model of the two instructors are very similar. Hence, we decided to abstract the flow models based on the users' role - student and teaching assistants.</p>
                     <p>The flow models allowed us to understand the interaction between users of different role in the system and their main task of using the system.</p>
-                    <img class="portfolio-pic img-rounded-only" src="images/query/flow.jpg" alt="Flow model diagrams for student and teaching assistant roles">
+                    <img class="portfolio-pic img-rounded-only" src="images/query/flow.webp" alt="Flow model diagrams for student and teaching assistant roles" loading="lazy">
 
                     <h4 class="bold-text">Sequence Models</h4> <p>Since the sequence models for both teaching assistants are similar, we decided to create a congregated sequence model for the role of teaching assistants. </p>
                     <p>The sequence models allowed us to <b>understand the flow of the users' task</b> based on their role in the system, and <b>at which action or screen does breakdowns or frustrations happen</b>.</p>
                     <p>We found out that Teaching Assistants use the platform because it is their job to help answer questions in the platform. The follow a systematic way to answer as much questions that were unresolved
                         as they could to perform their duty.</p>
-                    <img class="portfolio-pic img-rounded-only" style="margin-bottom: 20px" src="images/query/sequence_ta.jpg" alt="Sequence model diagram for teaching assistants">
+                    <img class="portfolio-pic img-rounded-only mb-sm" src="images/query/sequence_ta.webp" alt="Sequence model diagram for teaching assistants" loading="lazy">
                     <p>Due to the very small sample size, we could not say this with high confidence, but we found out that students typically only use the platform when they have specific questions in mind.
                     They would then proceed to performing actions that answer their doubt. It is less likely that they will participate in answering other's questions.</p>
-                    <img class="portfolio-pic img-rounded-only" src="images/query/sequence_student.jpg" alt="Sequence model diagram for students">
+                    <img class="portfolio-pic img-rounded-only" src="images/query/sequence_student.webp" alt="Sequence model diagram for students" loading="lazy">
 
                     <h4 class="bold-text">Artifact Models</h4> <p>The artifact model allowed us to identify which part of the application causes the breakdown or frustrations.</p>
-                    <img class="portfolio-pic img-rounded-only" src="images/query/artifact.png" alt="Artifact model showing interactions with UI elements">
+                    <img class="portfolio-pic img-rounded-only" src="images/query/artifact.webp" alt="Artifact model showing interactions with UI elements" loading="lazy">
 
                     <h4 class="bold-text">Physical & Cultural Models</h4> <p>We drew out the physical and cultural models for each of our participants. However, We found that they did not provide us any useful information.</p>
                 </section>
@@ -122,9 +105,9 @@
                     <h3 class="portfolio-subtitle">Storyboard</h3> <p>First, the user got confused about the course concept. Then they went to the platform and tried to search for similar questions
                         but could not found any similar questions. Hence, the user crafted a new post and went back to
                         study while waiting for the responses. When someone responded to the post, they received a
-                        notification on their phone. The user returned to the platform, and saw that their problems were finally resolved.</p> <img class="portfolio-pic img-rounded-only" src="images/query/storyboard.png" alt="Storyboard illustrating a user's journey asking a question on the platform">
+                        notification on their phone. The user returned to the platform, and saw that their problems were finally resolved.</p> <img class="portfolio-pic img-rounded-only" src="images/query/storyboard.webp" alt="Storyboard illustrating a user's journey asking a question on the platform" loading="lazy">
 
-                    <h3 class="portfolio-subtitle">Lo-fi prototypes</h3> <img class="portfolio-pic img-rounded-only" src="images/query/lofi-3.png" alt="Low fidelity wireframe showing main Query interface layout">
+                    <h3 class="portfolio-subtitle">Lo-fi prototypes</h3> <img class="portfolio-pic img-rounded-only" src="images/query/lofi-3.webp" alt="Low fidelity wireframe showing main Query interface layout" loading="lazy">
                     <p>
                         <b>The problem: </b> Cluttered UI <br>
                         <b>The solution: </b> Refreshed the user interface for a more modern look, and only include features that were frequently used by the users. <br>
@@ -136,14 +119,14 @@
                         This ensures students can receive updates about their questions and doubts, and ensure that instructors would not accidentally miss out on follow up questions asked by students.
                     </p>
 
-                    <img class="portfolio-pic img-rounded-only" src="images/query/lofi-1.png" alt="Low fidelity wireframe showing Query search interface with tag suggestions">
+                    <img class="portfolio-pic img-rounded-only" src="images/query/lofi-1.webp" alt="Low fidelity wireframe showing Query search interface with tag suggestions" loading="lazy">
                     <p>
                         <b>The problem: </b> Poor search experience<br>
                         <b>The solution: </b> We plan to incorporate a more <b>contextual tags</b>. When a user create a new post, the platform will <b>generate tags suggestions</b> based on the context of the post. When another user is
                         searching, <b>trending tags and related tags will be suggested</b> to the user, allowing them to find the post they intended easier.
                     </p>
 
-                    <img class="portfolio-pic img-rounded-only" src="images/query/lofi-2.png" alt="Low fidelity wireframe showing Query tabbed interface for posts">
+                    <img class="portfolio-pic img-rounded-only" src="images/query/lofi-2.webp" alt="Low fidelity wireframe showing Query tabbed interface for posts" loading="lazy">
                     <p>
                         <b>The problem: </b> Too much context switch, making cross referencing hard.<br>
                         <b>The solution: </b> We plan to introduce <b>tabs</b> to the platform. This creates a centralized workplace for users to open multiple posts at the same time. Previously, when the user click on a post, they will
@@ -153,25 +136,25 @@
 
                     <p><b>Even less cluttered UI: </b>We plan to remove all unneccesary features and buttons that were not part of the user's core task and goals.</p>
 
-                    <h3 class="portfolio-subtitle">Hi-fi prototypes</h3> <img class="portfolio-pic img-rounded-only" src="images/query/color.png" alt="Color palette defined for the Query app redesign">
+                    <h3 class="portfolio-subtitle">Hi-fi prototypes</h3> <img class="portfolio-pic img-rounded-only" src="images/query/color.webp" alt="Color palette defined for the Query app redesign" loading="lazy">
                     <p>To create a consistent experience, we have define the three main color scheme in our interface, each represent a specific meaning in the interface.</p>
 
-                    <h4 class="bold-text">Home screen - overview, classes, trending posts</h4> <img class="portfolio-pic img-rounded-only" src="images/query/hifi-1.png" alt="High fidelity mockup of the Query home screen">
+                    <h4 class="bold-text">Home screen - overview, classes, trending posts</h4> <img class="portfolio-pic img-rounded-only" src="images/query/hifi-1.webp" alt="High fidelity mockup of the Query home screen" loading="lazy">
                     <p>In the old implementation, there's no home screen. The home screen <b>provides an overview</b> for the user's classes. This includes <b>number of unread, unanswered, and unresolved posts</b>
                     across all classes that the user is enrolled in for the semester. It also shows <b>all the classes the user is enrolled in</b>, so they can quickly access the class they intended to.
                     Finally, it also shows some <b>trending posts</b> that the user might not want to miss out on.</p>
 
-                    <h4 class="bold-text">Enrolling made easier</h4> <img class="portfolio-pic img-rounded-only" src="images/query/hifi-onboarding.png" alt="High fidelity mockup of the Query course enrollment and notification settings screen">
+                    <h4 class="bold-text">Enrolling made easier</h4> <img class="portfolio-pic img-rounded-only" src="images/query/hifi-onboarding.webp" alt="High fidelity mockup of the Query course enrollment and notification settings screen" loading="lazy">
                     <p>One of the flaws of the old implementation, revealed in the contextual inquiry, is that <b>users have to explicitly go to the settings to change the notification settings</b> of a class. Because of its' hidden nature, users
                     might not know that they have the ability to change the notifications. Hence in the redesigned enrolling system, we change it into a <b>step-wise onboarding experience</b>, and making sure that they explicitly choose the notifications
                     preference they want for each course.</p>
 
-                    <h4 class="bold-text">Class Overview - Clearer indicators and more useful information</h4> <img class="portfolio-pic img-rounded-only" src="images/query/hifi-class-overview.png" alt="High fidelity mockup of the Query class overview screen">
+                    <h4 class="bold-text">Class Overview - Clearer indicators and more useful information</h4> <img class="portfolio-pic img-rounded-only" src="images/query/hifi-class-overview.webp" alt="High fidelity mockup of the Query class overview screen" loading="lazy">
                     <p>The class overview page is minimally refreshed. Instead of three red exclaimation mark on the old interface, we <b>utilized the three defined color scheme to differentiate these categories</b>.
                         This allowed users to be able to read the correct information easier without having to read the textual information of the category. In addition, the "jobs" feature is completely removed
                         from our implementation. Instead, we <b>replace the jobs feature with trending post of the current class</b>. These changes are consistent with the home screen.</p>
 
-                    <h4 class="bold-text">Posts and Search - Minor refresh</h4> <img class="portfolio-pic img-rounded-only" src="images/query/hifi-post.png" alt="High fidelity mockup of the Query post viewing and search interface">
+                    <h4 class="bold-text">Posts and Search - Minor refresh</h4> <img class="portfolio-pic img-rounded-only" src="images/query/hifi-post.webp" alt="High fidelity mockup of the Query post viewing and search interface" loading="lazy">
                     <p>We employ the <b>if not broken, don't change</b> philosophy here. The <b>Master-Detail layout</b> works perfect. Furthermore, the indicator on the left whether an instructor has answered, or if
                     the post is unanswered or unresolved is something our research participant used extensively during their browsing process. Hence, we plan to keep these with a minor refresh to the looks.
                     Utilizing the same <b>3-color scheme</b> we defined earlier, the user can <b>know the status of the post by looking at the color</b> of the post. In addition, we plan to <b>include tags so that user
@@ -184,11 +167,11 @@
                     <p><b>Related posts</b> are also provided at the bottom of the post if students were still confused about the course topics and would like to explore similar post.</p>
                     <p>We also moved all <b>actionable buttons</b> to the bottom of all responses. Previously, these buttons were not grouped together, making it difficult for users to know what features were available to them.</p>
 
-                    <h4 class="bold-text">Class Sidebar</h4> <img class="portfolio-pic img-rounded-only" src="images/query/hifi-notifications.png" alt="High fidelity mockup of the Query class sidebar showing notifications">
+                    <h4 class="bold-text">Class Sidebar</h4> <img class="portfolio-pic img-rounded-only" src="images/query/hifi-notifications.webp" alt="High fidelity mockup of the Query class sidebar showing notifications" loading="lazy">
                     <p>Previously, the user has to select a class before they can see any further information about the class. We plan to incorporate a <b>class sidebar</b> that provides a more in-depth overview of each classes.
                     The user has <b>quick and easy access to unread/unanswered/unresolved posts</b> whereever they are.</p>
 
-                    <h4 class="bold-text">Rich format links</h4> <img class="portfolio-pic img-rounded-only" src="images/query/hifi-link.png" alt="High fidelity mockup showing rich link previews in Query posts">
+                    <h4 class="bold-text">Rich format links</h4> <img class="portfolio-pic img-rounded-only" src="images/query/hifi-link.webp" alt="High fidelity mockup showing rich link previews in Query posts" loading="lazy">
                     <p><b>The problem: </b>To link to another post, users have to use the three-digit identifier of the post. The id number provides no context of the post. <br>
                     <b>The solution: </b>When the user paste it on the platform, we plan to generate a rich format visual to provide context to the post.</p>
                 </section>
@@ -209,8 +192,8 @@
                     <p>The usability testing is a nerve-racking process for our team as we figure out whether our design solution did address the problems we identified from the original design solution.</p>
 
                     <h3 class="portfolio-subtitle">Results and Findings</h3> <p>We plot out graphs to visualize the metrics we collected in our usability testing. The plots are broken down to subtasks of scenarios.</p>
-                    <img class="portfolio-pic img-rounded-only" src="images/query/usability-1.png" alt="Graph showing usability testing results - Frustration/Confusion Count">
-                    <img class="portfolio-pic img-rounded-only" src="images/query/usability-2.png" alt="Graph showing usability testing results - Task Completion Rate">
+                    <img class="portfolio-pic img-rounded-only" src="images/query/usability-1.webp" alt="Graph showing usability testing results - Frustration/Confusion Count" loading="lazy">
+                    <img class="portfolio-pic img-rounded-only" src="images/query/usability-2.webp" alt="Graph showing usability testing results - Task Completion Rate" loading="lazy">
                     <p>The average <b>SUS Usability Score</b> we collected is <b>79</b>, which is a higher than average score.</p>
 
                     <p>At a higher level, it seems that the success rate of tasks for the design solution is high, but with some confusions. This might be caused by the fact that the users are interacting with
@@ -227,12 +210,12 @@
                         </ol>
                     </p>
 
-                    <h3 class="portfolio-subtitle">Making changes</h3> <img class="portfolio-pic img-rounded-only" src="images/query/change-1.png" alt="Mockup showing changes made after usability testing - Home screen adjustments">
+                    <h3 class="portfolio-subtitle">Making changes</h3> <img class="portfolio-pic img-rounded-only" src="images/query/change-1.webp" alt="Mockup showing changes made after usability testing - Home screen adjustments" loading="lazy">
                     <p><b>The problem: </b>Classes card are too color heavy and meaning of color cannot be inferred directly.<br>
                     <b>The solution: </b>Remove colors, and use traditional text. <br>
                     <b>Bonus changes: </b>Include popular response on trending post to provide more infomation at a glance.</p>
 
-                    <img class="portfolio-pic img-rounded-only" src="images/query/change-2.png" alt="Mockup showing changes made after usability testing - Search and post adjustments">
+                    <img class="portfolio-pic img-rounded-only" src="images/query/change-2.webp" alt="Mockup showing changes made after usability testing - Search and post adjustments" loading="lazy">
                     <p><b>The problem: </b>Search scope was unclear.<br>
                     <b>The solution: </b>Clearly communicate out the scope of the search. <br>
                     <b>Bonus changes: </b><b>Remove bookmark and share of responses</b> because responses does not provide any meaning without the post. Also
@@ -259,41 +242,6 @@
                     </p>
                 </section>
 
-            </div> <section class="contact-section" id="contact">
-                <div class="section-header">
-                    <h2 class="fade">Connect with me!<br>👋👋👋</h2>
-                    <br>
-                    <div class="d-flex align-items-center justify-content-center">
-                        <p id="contact-desc">Open to any job and collaboration opportunities, or even a coffee chat! Feel free to connect with me with any of the options below.</p>
-                    </div>
-                </div>
-                <div class="contact-bar">
-                     <div class="expand-icon">
-                        <a href="mailto:sgoh4@wisc.edu" target="_blank">
-                            <img class="contact-icon" src="images/icons/mail-142.svg" alt="Email">
-                            <span class="link-text">sgoh4@wisc.edu</span>
-                        </a>
-                    </div>
-                    <div class="expand-icon">
-                        <a href="https://www.linkedin.com/in/sunandagoh/" target="_blank">
-                            <img class="contact-icon" src="images/icons/linkedin.svg" alt="LinkedIn">
-                            <span class="link-text">Sunanda Xi Yue Goh</span>
-                        </a>
-                    </div>
-                    <div class="expand-icon">
-                        <a href="https://github.com/su-goh" target="_blank">
-                            <img class="contact-icon" src="images/icons/github-logo.svg" alt="GitHub">
-                            <span class="link-text">Github su-goh</span>
-                        </a>
-                    </div>
-                </div>
-            </section> </main> <footer class="footer">
-            <div class="footer-lic">
-                <a href="https://icons8.com/" target="_blank" rel="noopener noreferrer"><b>Icons by Icons8</b></a>
-            </div>
-            <div class="footer-lic">
-                <a href="./license.html"><b>Credits</b></a>
-            </div>
-        </footer> <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-gtEjrD/SeCtmISkJkNUaaKMoLD0//ElJ19smozuHV6z3Iehds+3Ulb9Bn9Plx0x4" crossorigin="anonymous"></script>
+            </div> <site-contact></site-contact> </main> <site-footer></site-footer>
       </body>
 </html>

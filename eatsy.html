@@ -6,12 +6,10 @@
         <meta name="description" content="UX case study for designing Eatsy, a meal management and cooking app using cultural probes, heuristic evaluation, and cognitive walkthroughs.">
         <meta name="robots" content="noindex">
 
-        <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-+0n0xVW2eSR5OomGNYDnhzAbDsOXxcvSN1TPprVMTNDbiYZCxYbOOl7+AMvyTG2x" crossorigin="anonymous">
         <link rel="stylesheet" href="css/style.css">
 
-        <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-        <script type="text/javascript" src="script/script.js"></script>
+        <script src="script/components.js" defer></script>
+    <script src="script/script.js" defer></script>
 
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-YPZRY4D8M0"></script>
         <script>
@@ -23,22 +21,7 @@
     </head>
 
     <body>
-        <header>
-            <nav class="navbar">
-                <a href="./index.html" id="nav-logo"><b>Sunanda's Portfolio</b></a>
-                <div class="nav-links">
-                    <button class="hbg-menu" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="menu-list">
-                        <img src="./images/icons/hamburger_button_menu_icon_155296.svg" alt="Menu" aria-hidden="true">
-                    </button>
-                    <ul id="menu-list">
-                        <li><a href="./index.html#about">About Me</a></li>
-                        <li><a href="./index.html#youtube-projects">YouTube</a></li>
-                        <li><a href="./index.html#portfolio">Portfolio</a></li>
-                        <li><a href="./index.html#contact">Contact</a></li>
-                    </ul>
-                </div>
-            </nav>
-        </header>
+        <site-header></site-header>
 
         <div class="scroll-indicator">
             <div class="progress-container">
@@ -49,8 +32,8 @@
         <main>
             <section aria-labelledby="page-title" class="portfolio-headings">
                 <h1 id="page-title" class="portfolio-title">Meal Management and Cooking App UX Case Study</h1>
-                <h5 style="margin-bottom: 50px">Designing an app that helps users manage their meals, reduce food waste, and learn to cook</h5>
-                <img class="rounded-corners portfolio-main-img" src="images/eatsy_thumbnail.png" alt="Eatsy app mockup showing recipe screen on a phone">
+                <h5>Designing an app that helps users manage their meals, reduce food waste, and learn to cook</h5>
+                <img class="rounded-corners portfolio-main-img" src="images/eatsy_thumbnail.webp" alt="Eatsy app mockup showing recipe screen on a phone">
             </section>
 
             <div class="portfolio-body">
@@ -80,15 +63,15 @@
                     <h3 class="portfolio-subtitle">Affinity Diagrams to discover patterns</h3>
                     <p>After collecting the data from our participants, we conducted an <b>affinity diagramming session</b> to discover common patterns
                     that our participants experienced during their cooking sessions.</p>
-                    <img class="portfolio-pic img-rounded-only" src="./images/eatsy/affinity.jpg" alt="Affinity diagram showing clustered notes from cultural probe data">
+                    <img class="portfolio-pic img-rounded-only" src="./images/eatsy/affinity.jpg" alt="Affinity diagram showing clustered notes from cultural probe data" loading="lazy">
 
                     <h3 class="portfolio-subtitle">Work Models to reveal breakdowns</h3>
                     <p>We built the <b>sequence model</b> to identify at which stage of the cooking process does the participants experience frustrations.</p>
                     <div class="center-img">
-                         <img class="img-rounded-only" style="width: 50%" src="./images/eatsy/sequence.jpg" alt="Sequence model diagram showing steps and breakdowns in the cooking process">
+                         <img class="img-rounded-only img-w-50" src="./images/eatsy/sequence.webp" alt="Sequence model diagram showing steps and breakdowns in the cooking process" loading="lazy">
                     </div>
                     <p>We also built <b>artifact model</b> to understand how the participants interact with physical artifact in the kitchen.</p>
-                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/artifact.jpg" alt="Artifact model diagram showing physical items used during cooking">
+                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/artifact.jpg" alt="Artifact model diagram showing physical items used during cooking" loading="lazy">
                 </section>
 
                 <section aria-labelledby="key-findings-heading">
@@ -108,11 +91,11 @@
 
                     <h3 class="portfolio-subtitle">Storyboard</h3>
                     <p>We start by <b>storyboarding</b> a hypothetical use case of the application.</p>
-                     <img class="portfolio-pic img-rounded-only" style="margin-bottom: 50px;" src="./images/eatsy/storyboard.png" alt="Storyboard showing a user journey using the meal planning app">
+                     <img class="portfolio-pic img-rounded-only mb-lg" src="./images/eatsy/storyboard.webp" alt="Storyboard showing a user journey using the meal planning app" loading="lazy">
 
                     <h3 class="portfolio-subtitle">Sketches</h3>
                     <h4 class="bold-text">Idea One</h4>
-                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/sketch-1.jpg" alt="Early sketch of app interface focusing on weekly meal planning and shopping cart">
+                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/sketch-1.webp" alt="Early sketch of app interface focusing on weekly meal planning and shopping cart" loading="lazy">
                     <p>One of the ideas we had was the app would <b>ask the users to add the meals they want to cook</b> for the week to
                         the cooking list of the week. <b>All required ingredients will then be automatically added to their cart</b> and the
                         users can treat it as a shopping list, or <b>can directly purchase them from third-party vendors</b> like Walmart.
@@ -123,7 +106,7 @@
                     <b>3. </b> What if the third-party vendor is not located near the user, or is not the choice of the user?</p>
 
                     <h4 class="bold-text">Idea Two</h4>
-                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/sketch-2.jpg" alt="Revised sketch showing an 'explore' page and manual ingredient adding">
+                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/sketch-2.webp" alt="Revised sketch showing an 'explore' page and manual ingredient adding" loading="lazy">
                     <p><b>Solution: </b><br>
                     <b>1. </b>Change the home page to an "explore" page. The user can view a food and start cooking immediately, or
                         save to their list if they want to plan a meal plan. <br>
@@ -133,7 +116,7 @@
                     </p>
 
                     <h4 class="bold-text">Additional screens</h4>
-                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/sketch-3.jpg" alt="Sketches of additional screens: customized lists, tags/search, and audio/video tutorials">
+                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/sketch-3.webp" alt="Sketches of additional screens: customized lists, tags/search, and audio/video tutorials" loading="lazy">
                     <p>
                         <b>1. </b> To compensate the inability to make a meal plan, an alternative is to allow <b>customized list</b>.
                         The user can create customized lists based on their planning. <br>
@@ -149,29 +132,29 @@
                     <p>After getting the general idea of how the app would look like through sketching, we created some lo-fi prototypes to define
                     more details of the screen.
                     </p>
-                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/lofi.jpg" alt="Low-fidelity wireframes showing key screens and interactions">
+                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/lofi.webp" alt="Low-fidelity wireframes showing key screens and interactions" loading="lazy">
 
                     <h4 class="bold-text">Hi-fi Prototype</h4>
                     <p>Finally, we start to define all low-level details of the prototype.</p>
 
                     <h4 class="bold-text">1. Home and Search</h4>
-                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/hifi-1.png" alt="High-fidelity mockup of Home and Search screens">
+                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/hifi-1.webp" alt="High-fidelity mockup of Home and Search screens" loading="lazy">
                     <h4 class="bold-text">2. Shopping List</h4>
-                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/hifi-2.png" alt="High-fidelity mockup of Shopping List screen">
+                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/hifi-2.webp" alt="High-fidelity mockup of Shopping List screen" loading="lazy">
                     <h4 class="bold-text">3. Recipe and Cooking Screen</h4>
-                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/hifi-3.png" alt="High-fidelity mockup of Recipe details and Cooking steps screens">
+                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/hifi-3.webp" alt="High-fidelity mockup of Recipe details and Cooking steps screens" loading="lazy">
                 </section>
 
                 <section aria-labelledby="evaluation-heading">
                     <h2 id="evaluation-heading" class="portfolio-section-title"><b>06/</b> Evaluation - Empirical-based testing</h2>
                     <h3 class="portfolio-subtitle">Heuristic Evaluation</h3>
-                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/hueristic.png" alt="Table showing results of heuristic evaluation">
+                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/hueristic.webp" alt="Table showing results of heuristic evaluation" loading="lazy">
                     <p>We decided to use <b>heuristic evaluation</b> to evaluate the usability our design. This is because users would be mainly
                         on the move or will be multitasking while using the app. Hence, we find it more appropriate to not use user-based testing.
                     </p>
 
                     <h3 class="portfolio-subtitle">Cognitive Walkthrough</h3>
-                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/cognitive.png" alt="Diagram illustrating cognitive walkthrough results for key tasks">
+                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/cognitive.webp" alt="Diagram illustrating cognitive walkthrough results for key tasks" loading="lazy">
                     <p>Since user-based testing was not performed, we used <b>cognitive walkthrough</b> to evaluate our design as it
                         <b>allows us to be in the shoes of the user</b>. We first define a few common tasks and each action associated with the task
                         and create success or failure story based on our understanding of the persona of our users.</p>
@@ -179,7 +162,7 @@
                     <h3 class="portfolio-subtitle">Findings and Solutions</h3>
 
                     <p><b>1. Unsure if recipes/ingredients are added, and no easy way to undo actions</b></p>
-                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/final-1.png" alt="Mockup showing notification badge and undo button after adding items">
+                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/final-1.webp" alt="Mockup showing notification badge and undo button after adding items" loading="lazy">
                     <p><b>The problem: </b>When the users add a recipe to their saved list, or ingredients to their shopping list, it is unclear whether those actions
                         were being performed. <br>
                     <b>The solution: </b>Include a notification badge upon adding to saved list or shopping list.</p>
@@ -188,18 +171,18 @@
                     <b>The solution: </b>Include an undo button on the notification badge that allows user to quickly undo the "add" action.</p>
 
                     <p><b>2. Unnoticeable Progress Bar</b></p>
-                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/final-2.png" alt="Mockup showing improved progress bar at the top of the cooking screen">
+                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/final-2.webp" alt="Mockup showing improved progress bar at the top of the cooking screen" loading="lazy">
                     <p><b>The problem: </b>The progress bar in the previous design was at the bottom and is almost unnoticeable. <br>
                     <b>The solution: </b>Move the progress bar to the top with a different design that communicates which step the user is in clearly. In addition,
                     the user can now "jump" to other steps as they wish.</p>
 
                     <p><b>3. Search History</b></p>
-                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/final-3.png" alt="Mockup showing recent search history on the search page">
+                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/final-3.webp" alt="Mockup showing recent search history on the search page" loading="lazy">
                     <p><b>The problem: </b>The users have to explicitly remember their previous search term to find a recipe that find previously. <br>
                     <b>The solution: </b>Include search history on the search page for the user to access.</p>
 
                     <p><b>4. Losing cooking context & lack of customized ingredient list</b></p>
-                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/final-4.png" alt="Mockup showing 'continue cooking' card and customized list management">
+                     <img class="portfolio-pic img-rounded-only" src="./images/eatsy/final-4.webp" alt="Mockup showing 'continue cooking' card and customized list management" loading="lazy">
                     <p><b>The problem: </b>If the user exited the cooking screen before completing the meal, they have go through a series of steps in order to return to
                     that page. <br>
                     <b>The solution: </b>If the user recently cooked something and did not complete through the final step, a 'continue cooking' card will be shown in the
@@ -225,41 +208,6 @@
                     </p>
                 </section>
 
-            </div> <section class="contact-section" id="contact">
-                <div class="section-header">
-                    <h2 class="fade">Connect with me!<br>👋👋👋</h2>
-                    <br>
-                    <div class="d-flex align-items-center justify-content-center">
-                        <p id="contact-desc">Open to any job and collaboration opportunities, or even a coffee chat! Feel free to connect with me with any of the options below.</p>
-                    </div>
-                </div>
-                <div class="contact-bar">
-                     <div class="expand-icon">
-                        <a href="mailto:sgoh4@wisc.edu" target="_blank">
-                            <img class="contact-icon" src="images/icons/mail-142.svg" alt="Email">
-                            <span class="link-text">sgoh4@wisc.edu</span>
-                        </a>
-                    </div>
-                    <div class="expand-icon">
-                        <a href="https://www.linkedin.com/in/sunandagoh/" target="_blank">
-                            <img class="contact-icon" src="images/icons/linkedin.svg" alt="LinkedIn">
-                            <span class="link-text">Sunanda Xi Yue Goh</span>
-                        </a>
-                    </div>
-                    <div class="expand-icon">
-                        <a href="https://github.com/su-goh" target="_blank">
-                            <img class="contact-icon" src="images/icons/github-logo.svg" alt="GitHub">
-                            <span class="link-text">Github su-goh</span>
-                        </a>
-                    </div>
-                </div>
-            </section> </main> <footer class="footer">
-            <div class="footer-lic">
-                <a href="https://icons8.com/" target="_blank" rel="noopener noreferrer"><b>Icons by Icons8</b></a>
-            </div>
-            <div class="footer-lic">
-                <a href="./license.html"><b>Credits</b></a>
-            </div>
-        </footer> <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-gtEjrD/SeCtmISkJkNUaaKMoLD0//ElJ19smozuHV6z3Iehds+3Ulb9Bn9Plx0x4" crossorigin="anonymous"></script>
+            </div> <site-contact></site-contact> </main> <site-footer></site-footer>
       </body>
 </html>

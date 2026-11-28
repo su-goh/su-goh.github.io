@@ -1,10 +1,14 @@
-/* Import Google Font */
+/* ============================================= */
+/* Fonts & Design Tokens                         */
+/* ============================================= */
+
 @font-face {
     font-family: "Plus Jakarta Sans";
     src: url("../fonts/PlusJakartaSans-Regular.woff2") format("woff2"),
         url("../fonts/PlusJakartaSans-Regular.woff") format("woff");
     font-weight: 400;
     font-style: normal;
+    font-display: swap;
 }
 
 @font-face {
@@ -13,40 +17,185 @@
         url("../fonts/PlusJakartaSans-Bold.woff") format("woff");
     font-weight: bold;
     font-style: normal;
+    font-display: swap;
 }
 
-/* Base body styling */
-body {
-    font-family: "Plus Jakarta Sans", sans-serif;
-    margin: 0;
+:root {
+    --font-sans: "Plus Jakarta Sans", sans-serif;
+    --color-text: #212529;
+    --color-muted: #555;
+    --color-subtle: #666;
+    --color-bg: #fff;
+    --color-surface-blue: #f9fafc;
+    --color-card-body-blue: rgb(216, 228, 255);
+    --color-footer-bg: #e1ebf5;
+    --color-dark-surface: rgb(36, 36, 36);
+    --color-dark-hover: rgb(77, 77, 77);
+    --color-accent-cyan: rgb(76, 223, 228);
+    --color-accent-purple: rgb(170, 108, 228);
+    --color-accent-blue: rgb(80, 80, 255);
+    --color-youtube-red: #ff0000;
+    --color-progress: #04aa6d;
+    --color-link: #0d6efd;
+    --color-border: #eee;
+    --radius-md: 10px;
+    --radius-lg: 15px;
+    --radius-pill: 50px;
+    --shadow-card: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ============================================= */
+/* Base Reset & Typography                       */
+/* ============================================= */
+
+*, *::before, *::after {
     box-sizing: border-box;
 }
 
-*, *:before, *:after {
-  box-sizing: inherit;
+body {
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    margin: 0;
 }
 
-/* Header and Navigation Styles */
+h1, h2, h3, h4, h5, h6 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+p, ul, ol {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+a {
+    color: var(--color-link);
+    text-decoration: underline;
+}
+
+img {
+    vertical-align: middle;
+}
+
+b, strong {
+    font-weight: bold;
+}
+
+site-header,
+site-contact,
+site-footer {
+    display: block;
+}
+
+/* ============================================= */
+/* Utility & Shared Component Classes            */
+/* ============================================= */
+
+.rounded-circle { border-radius: 50%; }
+.bold-text { font-weight: bold; }
+
+.text-red { color: #c00; }
+.text-green { color: #198754; }
+
+.ai-disclaimer {
+    margin-top: 3rem;
+    padding: 1rem 1.25rem;
+    color: #41464b;
+    background-color: #e2e3e5;
+    border: 1px solid #d3d6d8;
+    border-radius: 0.375rem;
+}
+
+.ai-disclaimer h4 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: inherit;
+}
+
+.ai-disclaimer p {
+    font-size: 0.9rem;
+    margin-bottom: 0;
+}
+
+/* Data Tables (Course Search Case Study) */
+.table {
+    width: 100%;
+    margin-bottom: 1.5rem;
+    color: var(--color-text);
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.table th,
+.table td {
+    padding: 0.6rem 0.75rem;
+    vertical-align: top;
+    text-align: left;
+}
+
+.table-sm th,
+.table-sm td {
+    padding: 0.4rem 0.6rem;
+}
+
+.table-bordered th,
+.table-bordered td {
+    border: 1px solid #dee2e6;
+}
+
+.table-hover tbody tr:hover {
+    filter: brightness(0.97);
+}
+
+.caption-top {
+    caption-side: top;
+}
+
+.table caption {
+    padding: 0.5rem 0;
+    color: #6c757d;
+    text-align: left;
+    font-weight: bold;
+}
+
+.table-light { background-color: #f8f9fa; }
+.table-info { background-color: #cff4fc; }
+.table-warning { background-color: #fff3cd; }
+.table-danger { background-color: #f8d7da; }
+.table-success { background-color: #d1e7dd; }
+.table-secondary { background-color: #e2e3e5; }
+
+/* ============================================= */
+/* Header & Navigation                           */
+/* ============================================= */
+
 .navbar {
+    position: relative;
     margin-top: 2%;
     margin-bottom: 3%;
     display: flex;
     justify-content: space-between;
-    /* align-items: center; */ /* Changed from center */
-    align-items: baseline; /* FIX: Align items based on text baseline */
-    padding-left: 10%;
-    padding-right: 10%;
+    align-items: baseline;
+    padding: 0.5rem 10%;
 }
 
 #nav-logo {
     font-size: 1.375rem;
     text-decoration: none;
-    color: black;
+    color: #000;
     font-weight: bold;
 }
 
 .navbar a {
-    color: black;
+    color: #000;
     transition: color 0.3s ease;
 }
 
@@ -72,7 +221,11 @@ body {
     margin: 0 10px;
 }
 
-/* Hamburger Menu Button Styling */
+.nav-links a {
+    text-decoration: none;
+    font-size: 1.125rem;
+}
+
 .hbg-menu {
     display: none;
     background: none;
@@ -89,55 +242,10 @@ body {
     width: auto;
 }
 
-.nav-links a {
-    text-decoration: none;
-    font-size: 1.125rem;
-}
+/* ============================================= */
+/* Introduction Section                          */
+/* ============================================= */
 
-/* Responsive Navigation */
-@media only screen and (max-width: 700px) {
-    .navbar {
-        padding-left: 5%;
-        padding-right: 5%;
-        margin-top: 15px; /* Reduced top margin for mobile */
-        margin-bottom: 20px; /* Reduced bottom margin for mobile */
-        align-items: center; /* Revert to center alignment for mobile if baseline looks odd */
-    }
-
-    .nav-links ul {
-        display: none;
-        position: absolute;
-        background-color: white;
-        top: 75px;
-        right: 0;
-        width: 100%;
-        z-index: 2;
-        max-height: 0;
-        overflow: hidden;
-        transition: max-height 0.5s ease-out;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        padding: 10px 0;
-    }
-
-    .nav-links ul li {
-        display: block;
-        margin: 10px 0;
-        width: 100%;
-        text-align: center;
-    }
-
-    .hbg-menu {
-        display: block;
-    }
-
-    #menu-list {
-       /* Styles controlled by JS setting max-height */
-    }
-}
-
-/* Introduction Section Styles */
 #pp {
     height: 150px;
     width: 150px;
@@ -145,34 +253,32 @@ body {
 }
 
 .white-section {
-    background-color: white;
+    background-color: var(--color-bg);
     padding: 50px 0;
 }
 
 .blue-section {
-    background-color: #f9fafc;
+    background-color: var(--color-surface-blue);
     padding-top: 50px;
-    padding-bottom: 200px; /* Keep padding for sticky effect space */
+    padding-bottom: 200px;
 }
 
 .intro {
-    /* These are also Bootstrap classes: d-flex align-items-center flex-column */
-    padding-left: 18%;
-    padding-right: 18%;
-    padding-top: 30px;
-    padding-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 18% 50px;
     text-align: center;
     opacity: 0;
     transform: translate(0, 50px);
-    transition: opacity 1.0s 0.3s, transform 1.0s ease;
-    transition-delay: 50ms;
-    position: relative; /* Add positioning context */
-    z-index: 1; /* Ensure it's above default layer */
+    transition: opacity 1s ease 50ms, transform 1s ease 50ms;
+    position: relative;
+    z-index: 1;
 }
 
 .intro-after-fade {
-    opacity: 1 !important;
-    transform: translate(0, 0) !important;
+    opacity: 1;
+    transform: translate(0, 0);
 }
 
 #intro-text {
@@ -191,54 +297,37 @@ body {
 
 #intro-text h5 {
     font-size: 1.5625rem;
-    color: #555;
+    color: var(--color-muted);
     margin-top: 15px;
 }
 
-/* Resume Button */
 .resume-button {
-    background-color: rgb(36, 36, 36);
-    border: 2px solid white;
-    border-radius: 50px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-dark-surface);
+    border: 2px solid var(--color-bg);
+    border-radius: var(--radius-pill);
     padding: 15px 25px;
     cursor: pointer;
+    text-decoration: none;
+    color: var(--color-bg);
+    font-weight: bold;
+    font-size: 1.1rem;
     transition: background-color 0.3s ease, border-color 0.3s ease;
     margin-top: 30px;
 }
 
-.resume-button p {
-    text-decoration: none;
-    color: white;
-    font-weight: bold;
-    margin: 0;
-    font-size: 1.1rem;
-}
-
 .resume-button:hover {
-    background-color: rgb(77, 77, 77);
-    border-color: rgb(77, 77, 77);
+    background-color: var(--color-dark-hover);
+    border-color: var(--color-dark-hover);
+    color: var(--color-bg);
 }
 
-/* Responsive Intro Section */
-@media only screen and (max-width: 700px) {
-    .intro, .intro-after-fade {
-        /* .intro also has d-flex flex-column align-items-center */
-        padding-left: 5%;
-        padding-right: 5%;
-        padding-top: 80px; /* Increased top padding further for mobile */
-        justify-content: flex-start; /* Align items to the top */
-    }
+/* ============================================= */
+/* Section Headers & Fade Animations             */
+/* ============================================= */
 
-    #intro-text h1 {
-        font-size: 2.5rem;
-    }
-
-    #intro-text h5 {
-        font-size: 1.3rem;
-    }
-}
-
-/* General Section Header Styles */
 .section-header {
     padding-top: 10vh;
     padding-bottom: 8vh;
@@ -251,20 +340,21 @@ body {
     margin-bottom: 20px;
 }
 
-/* General Fade Animation */
 .fade {
     opacity: 0;
     transform: translate(0, 50px);
-    transition: opacity 1.0s 0.3s, transform 1.0s ease;
-    transition-delay: 150ms;
+    transition: opacity 1s ease 150ms, transform 1s ease 150ms;
 }
 
 .after-fade {
-    opacity: 1 !important;
-    transform: translate(0, 0) !important;
+    opacity: 1;
+    transform: translate(0, 0);
 }
 
-/* Info Cards Section Styles (Experience Section) */
+/* ============================================= */
+/* Info Cards (Experience Section)               */
+/* ============================================= */
+
 .info-cards-container {
     display: flex;
     flex-direction: column;
@@ -273,33 +363,38 @@ body {
 }
 
 .info-card {
-    background-color: white;
-    border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    background-color: var(--color-bg);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-card);
     display: flex;
-    flex-direction: column; /* Stacked layout */
+    flex-direction: column;
     position: sticky;
     width: 80%;
     max-width: 900px;
-    margin-left: 10%;
-    margin-right: 10%;
-    margin-bottom: 50px;
+    margin: 0 10% 50px;
 }
 
-/* Sticky positioning offsets */
-#info-card-1 { top: 50px; }
-#info-card-2 { top: 75px; }
-#info-card-3 { top: 100px; }
-#info-card-4 { top: 125px; }
-
+.info-card:nth-child(1) { top: 50px; }
+.info-card:nth-child(2) { top: 75px; }
+.info-card:nth-child(3) { top: 100px; }
+.info-card:nth-child(4) { top: 125px; }
 
 .info-card-title {
     position: relative;
     margin: 0;
-    flex-basis: auto;
     padding: 50px 25px;
     text-align: center;
-    border-bottom: 1px solid #eee; /* Separator */
+    border-bottom: 1px solid var(--color-border);
+}
+
+.info-card-icon {
+    height: 75px;
+    margin-bottom: 10px;
+}
+
+.info-card-icon--sm {
+    height: 50px;
+    margin-bottom: 10px;
 }
 
 .title-type {
@@ -324,46 +419,24 @@ body {
 
 .title-date {
     font-size: 1.1rem;
-    color: #666;
+    color: var(--color-subtle);
 }
 
 .info-card-body {
     padding: 50px 25px;
-    display: block;
-    flex-basis: auto;
     font-size: 1.2rem;
     line-height: 1.6;
-    background-color: rgb(216, 228, 255);
+    background-color: var(--color-card-body-blue);
     border-radius: 0 0 5px 5px;
     text-align: center;
 }
 
-/* Responsive Info Cards */
-@media only screen and (max-width: 700px) {
-    .section-header h2 {
-        font-size: 2rem;
-    }
+/* ============================================= */
+/* Portfolio Project Cards                       */
+/* ============================================= */
 
-    .info-card {
-        width: 90%;
-        margin-left: 5%;
-        margin-right: 5%;
-        position: initial !important;
-        top: auto !important;
-        margin-bottom: 30px;
-    }
-
-    .info-cards-container {
-         padding-bottom: 50px;
-    }
-}
-
-
-/* Portfolio Section Styles */
 #portfolio {
-     padding-left: 10%;
-     padding-right: 10%;
-     padding-bottom: 50px;
+    padding: 0 10% 50px;
 }
 
 #project-div {
@@ -372,40 +445,53 @@ body {
 }
 
 .project-card {
-    background-color: rgb(36, 36, 36);
-    color: white;
-    box-shadow: 0 0px 3px 0 rgba(0,0,0,0.2);
+    background-color: var(--color-dark-surface);
+    color: var(--color-bg);
+    box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
     display: flex;
-    flex-direction: row; /* Default: Text left, Image right */
+    flex-direction: row;
     align-items: center;
     overflow: hidden;
 }
 
-/* Zigzag Pattern: Even cards reverse the flex direction */
-.project-card.even-card {
-    flex-direction: row-reverse; /* Image left, Text right */
+.project-card:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.project-card:first-child {
+    border-top-left-radius: var(--radius-md);
+    border-top-right-radius: var(--radius-md);
+}
+
+.project-card:last-child {
+    border-bottom-left-radius: var(--radius-md);
+    border-bottom-right-radius: var(--radius-md);
+}
+
+.project-card:only-child {
+    border-radius: var(--radius-md);
 }
 
 .project-card-desc {
     padding: 5%;
-    flex-basis: 50%; /* 50/50 split */
+    flex-basis: 50%;
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
 
 .project-card-img-div {
-    flex-basis: 50%; /* 50/50 split */
+    flex-basis: 50%;
     margin: 0;
     line-height: 0;
-    padding: 3%; /* Keep padding around the image */
+    padding: 3%;
 }
 
 .project-card-img {
     width: 100%;
     height: auto;
     display: block;
-    border-radius: 10px; /* Keep curved corners */
+    border-radius: var(--radius-md);
 }
 
 .card-title {
@@ -425,11 +511,10 @@ body {
 
 .project-bubble {
     background-color: transparent;
-    border-style: solid;
-    border-width: 1.5px;
-    border-radius: 50px;
+    border: 1.5px solid currentColor;
+    border-radius: var(--radius-pill);
     padding: 5px 15px;
-    font-size: .85rem;
+    font-size: 0.85rem;
     display: inline-block;
 }
 
@@ -439,121 +524,41 @@ body {
 }
 
 .card-text b {
-    color: rgb(76, 223, 228);
+    color: var(--color-accent-cyan);
 }
 
-.bubble-react { color: rgb(170, 108, 228); border-color: rgb(170, 108, 228); }
-.bubble-UX { color: rgb(76, 223, 228); border-color: rgb(76, 223, 228); }
-.bubble-js { color: yellow; border-color: yellow; }
-.bubble-html-css { color: greenyellow; border-color: greenyellow; }
-.bubble-others { color: pink; border-color: pink; }
+.bubble-react { color: var(--color-accent-purple); }
+.bubble-UX { color: var(--color-accent-cyan); }
+.bubble-js { color: yellow; }
+.bubble-others { color: pink; }
 
 .card-button {
     background-color: transparent;
-    border: 2px solid white;
-    border-radius: 50px;
+    border: 2px solid var(--color-bg);
+    border-radius: var(--radius-pill);
     padding: 12px 25px;
     display: inline-flex;
     justify-content: center;
     align-items: center;
     cursor: pointer;
+    text-decoration: none;
+    color: var(--color-bg);
+    font-weight: bold;
+    font-size: 1.1rem;
     transition: background-color 0.3s ease, color 0.3s ease;
     align-self: flex-start;
 }
 
 .card-button:hover {
-    background-color: white;
-    border-color: white;
+    background-color: var(--color-bg);
+    border-color: var(--color-bg);
+    color: var(--color-dark-surface);
 }
 
-.card-button:hover p {
-    color: rgb(36, 36, 36);
-}
+/* ============================================= */
+/* Contact Section                               */
+/* ============================================= */
 
-.card-button p {
-    font-weight: bold;
-    font-size: 1.1rem;
-    text-decoration: none;
-    color: white;
-    margin: 0;
-    transition: color 0.3s ease;
-}
-
-#first-project-card {
-    border-top-left-radius: 10px;
-    border-top-right-radius: 10px;
-}
-
-#final-project-card {
-    border-bottom-left-radius: 10px;
-    border-bottom-right-radius: 10px;
-}
-
-/* Responsive Project Cards */
-@media only screen and (max-width: 700px) {
-    #portfolio {
-        padding-left: 5%;
-        padding-right: 5%;
-    }
-
-    /* Correct mobile stacking order (Image always first) */
-    .project-card,
-    .project-card.odd-card,
-    .project-card.even-card {
-        flex-direction: column-reverse !important;
-    }
-
-    /* General mobile card styles */
-    .project-card {
-        padding-bottom: 30px;
-        border-radius: 0 !important; /* Remove rounding for intermediate cards */
-    }
-
-     .project-card-desc {
-        flex-basis: auto; /* Reset basis */
-        padding: 30px 5%;
-        align-items: center;
-        text-align: center;
-    }
-
-    .project-card-img-div {
-        flex-basis: auto; /* Reset basis */
-        width: 100%;
-        padding: 5%; /* Keep mobile padding */
-    }
-
-    .project-card-img {
-         border-radius: 10px; /* Keep mobile border-radius */
-    }
-
-    .button-container { }
-
-    .card-button {
-        align-self: center;
-    }
-
-    .card-title {
-        margin-top: 20px;
-        font-size: 1.5rem;
-    }
-
-    .project-type {
-        justify-content: center;
-    }
-
-    /* Correct rounding for first/last cards on mobile */
-     #first-project-card {
-        border-radius: 10px 10px 0 0 !important;
-    }
-    #final-project-card {
-        border-radius: 0 0 10px 10px !important;
-    }
-    #project-div article:only-child {
-        border-radius: 10px !important; /* If only one card exists */
-    }
-}
-
-/* Contact Section Styles */
 .contact-section {
     padding-bottom: 50px;
     text-align: center;
@@ -561,8 +566,7 @@ body {
 
 #contact-desc {
     font-size: 1.5625rem;
-    margin-left: 20%;
-    margin-right: 20%;
+    margin: 0 20% 1rem;
     color: #444;
     line-height: 1.6;
 }
@@ -573,13 +577,11 @@ body {
     justify-content: center;
     flex-wrap: wrap;
     gap: 10px;
-    margin-top: 40px;
-    margin-bottom: 50px;
+    margin: 40px 0 50px;
 }
 
 #top-contact-bar {
-    margin-top: 30px;
-    margin-bottom: 30px;
+    margin: 30px 0;
 }
 
 .contact-icon {
@@ -597,7 +599,7 @@ body {
 
 .expand-icon a {
     text-decoration: none;
-    color: black;
+    color: #000;
     font-weight: bold;
     display: flex;
     align-items: center;
@@ -615,33 +617,18 @@ body {
     white-space: nowrap;
 }
 
-.expand-icon:hover .link-text {
+.expand-icon:hover .link-text,
+.expand-icon a:focus-visible .link-text {
     max-width: 195px;
     opacity: 1;
 }
 
-/* Responsive Contact Section */
-@media only screen and (max-width: 700px) {
-    #contact-desc {
-        font-size: 1.3rem;
-        margin-left: 5%;
-        margin-right: 5%;
-    }
+/* ============================================= */
+/* Footer                                        */
+/* ============================================= */
 
-    .expand-icon .link-text {
-        max-width: 0;
-        opacity: 0;
-        transition: none;
-    }
-    .expand-icon:hover .link-text {
-         max-width: 0;
-         opacity: 0;
-    }
-}
-
-/* Footer Styles */
 .footer {
-    background-color: #e1ebf5;
+    background-color: var(--color-footer-bg);
     padding: 20px 10%;
     display: flex;
     justify-content: space-evenly;
@@ -666,7 +653,10 @@ body {
     text-decoration: underline;
 }
 
-/* Styles for Portfolio Detail Pages */
+/* ============================================= */
+/* Portfolio Detail Pages                        */
+/* ============================================= */
+
 .portfolio-headings {
     display: flex;
     flex-direction: column;
@@ -684,21 +674,19 @@ body {
 }
 
 .portfolio-headings h5 {
-     margin-bottom: 50px;
-     font-size: 1.3rem;
-     color: #555;
+    margin-bottom: 50px;
+    font-size: 1.3rem;
+    color: var(--color-muted);
 }
 
 .rounded-corners {
-    border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-card);
 }
 
-/* Utility class for only rounded corners */
 .img-rounded-only {
-    border-radius: 10px;
+    border-radius: var(--radius-md);
 }
-
 
 .portfolio-pic {
     width: 100%;
@@ -718,7 +706,7 @@ body {
 }
 
 .portfolio-body {
-    padding: 50px 18%; /* Adjusted horizontal padding */
+    padding: 50px 18%;
     font-size: 1.1rem;
     line-height: 1.7;
 }
@@ -744,8 +732,12 @@ body {
     font-size: 1.8rem;
     margin-top: 80px;
     margin-bottom: 30px;
-    border-bottom: 2px solid #eee;
+    border-bottom: 2px solid var(--color-border);
     padding-bottom: 10px;
+}
+
+.portfolio-section-title b {
+    color: var(--color-accent-blue);
 }
 
 .portfolio-subtitle {
@@ -761,7 +753,39 @@ body {
     margin: 30px 0;
 }
 
-/* Scroll Indicator Styles */
+.row-pics {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.youtube-container {
+    position: relative;
+    width: 100%;
+    height: 0;
+    padding-bottom: 56.25%;
+    margin: 30px 0;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+}
+
+.video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.tags {
+    color: orange;
+    font-weight: bold;
+}
+
+/* Scroll Progress Indicator */
 .scroll-indicator {
     position: fixed;
     top: 0;
@@ -779,84 +803,42 @@ body {
 
 .progress-bar {
     height: 8px;
-    background: #04AA6D;
+    background: var(--color-progress);
     width: 0%;
     transition: width 0.1s linear;
 }
 
-/* Utility Classes */
-.row-pics {
-    display: flex;
-    flex-direction: row;
-    width: 100%;
-    gap: 10px;
-    margin: 20px 0;
-}
+/* ============================================= */
+/* License Page                                  */
+/* ============================================= */
 
-.bold-text {
-    font-weight: bold;
-}
-
-.youtube-container {
-    position: relative;
-    width: 100%;
-    height: 0;
-    padding-bottom: 56.25%;
-    margin: 30px 0;
-    overflow: hidden;
-    border-radius: 10px;
-}
-
-.video {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    border: 0;
-}
-
-.tags {
-    color: orange;
-    font-weight: bold;
-}
-
-.portfolio-section-title b {
-    color: rgb(80, 80, 255);
-}
-
-/* Responsive Portfolio Detail Pages */
-@media only screen and (max-width: 700px) {
-    .portfolio-body {
-        padding: 30px 7%; /* Keep mobile padding */
-    }
-
-    .portfolio-main-img {
-        width: 100%;
-    }
-
-    .row-pics {
-        flex-direction: column;
-    }
-    .row-pics img {
-        width: 100% !important;
-    }
-}
-
-/* License Page Styles */
 .lic-body {
     padding: 50px 25%;
     font-size: 1.1rem;
     line-height: 1.6;
 }
 
-.lic-body h1, .lic-body h2, .lic-body h3, .lic-body h4, .lic-body h5 {
+.lic-body h1,
+.lic-body h2,
+.lic-body h3,
+.lic-body h4,
+.lic-body h5 {
     font-weight: bold;
     margin-bottom: 15px;
 }
 
 .lic-body h3 {
     margin-top: 50px;
+}
+
+.lic-icon {
+    height: 30px;
+    margin-bottom: 8px;
+}
+
+.lic-icon--lg {
+    height: 50px;
+    margin-bottom: 8px;
 }
 
 .lic-link {
@@ -873,21 +855,14 @@ body {
     margin-bottom: 10px;
 }
 
-@media only screen and (max-width: 700px) {
-    .lic-body {
-        padding: 30px 7%;
-    }
-}
-
-
 /* ============================================= */
-/* JS Scroll Effect Card Styles */
+/* YouTube Scroll-Driven Card Stack              */
 /* ============================================= */
 
 #yt-scroll-effect-container {
     position: relative;
     width: 100%;
-    height: 400vh; /* Increased height */
+    height: 400vh;
 }
 
 .yt-card-viewport {
@@ -910,9 +885,9 @@ body {
     max-width: 450px;
     height: 70%;
     max-height: 550px;
-    background-color: #fff;
-    border-radius: 15px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    background-color: var(--color-bg);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -928,22 +903,24 @@ body {
     z-index: 10;
     transform: translate(-50%, -50%) translateX(0) scale(1) rotateZ(0deg);
 }
+
 .yt-effect-card.is-next {
-     opacity: 0.6;
-     z-index: 9;
-     transform: translate(-50%, -50%) translateX(5%) scale(0.95) rotateZ(2deg);
+    opacity: 0.6;
+    z-index: 9;
+    transform: translate(-50%, -50%) translateX(5%) scale(0.95) rotateZ(2deg);
 }
+
 .yt-effect-card.is-stacked {
-     opacity: 0.3;
-     z-index: 8;
-     transform: translate(-50%, -50%) translateX(10%) scale(0.9) rotateZ(4deg);
+    opacity: 0.3;
+    z-index: 8;
+    transform: translate(-50%, -50%) translateX(10%) scale(0.9) rotateZ(4deg);
 }
+
 .yt-effect-card.is-exiting {
     opacity: 0;
     z-index: 5;
     transform: translate(-50%, -50%) translateX(-150%) scale(0.8) rotateZ(-10deg);
 }
-
 
 .yt-effect-card-image {
     width: 100%;
@@ -962,14 +939,14 @@ body {
 .yt-effect-card-title {
     font-size: 1.4rem;
     font-weight: bold;
-    margin: 0 0 10px 0;
+    margin: 0 0 10px;
     color: #333;
 }
 
 .yt-effect-card-description {
     font-size: 0.95rem;
     line-height: 1.5;
-    color: #555;
+    color: var(--color-muted);
     flex-grow: 1;
     margin-bottom: 15px;
 }
@@ -980,112 +957,263 @@ body {
     font-weight: bold;
     font-size: 0.9rem;
     padding: 8px 20px;
-    border-radius: 50px;
-    /* FIX: Use YouTube Red */
-    border: 1px solid #FF0000;
-    color: #FF0000;
-    background-color: transparent; /* Ensure no background */
-    transition: all 0.3s ease;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--color-youtube-red);
+    color: var(--color-youtube-red);
+    background-color: transparent;
+    transition: background-color 0.3s ease, color 0.3s ease;
     margin-top: auto;
     align-self: flex-start;
 }
+
 .yt-effect-card-button:hover {
-    /* FIX: Use YouTube Red */
-    background-color: #FF0000;
-    border-color: #FF0000; /* Ensure border stays red */
-    color: white;
+    background-color: var(--color-youtube-red);
+    border-color: var(--color-youtube-red);
+    color: var(--color-bg);
 }
 
-/* Responsive adjustments for the effect */
-@media only screen and (max-width: 768px) {
-    .yt-effect-card {
-        width: 80%;
-        height: 75%;
-    }
-    .yt-effect-card-title {
-        font-size: 1.2rem;
-    }
-    .yt-effect-card-description {
-        font-size: 0.9rem;
-    }
-}
-
-
 /* ============================================= */
-/* Image Modal Styles */
+/* Image Modal                                   */
 /* ============================================= */
 
-/* Style for images that trigger the modal */
 .clickable-yt-img {
     cursor: pointer;
     transition: opacity 0.3s ease;
 }
+
 .clickable-yt-img:hover {
     opacity: 0.8;
 }
 
-/* The Modal (background) */
 .modal {
-  display: none; /* Correct: Hidden by default */
-  position: fixed; /* Stay in place */
-  z-index: 1001; /* Sit on top */
-  padding: 20px; /* Add some padding around content */
-  left: 0;
-  top: 0;
-  width: 100%; /* Full width */
-  height: 100%; /* Full height */
-  overflow: auto; /* Enable scroll if needed */
-  background-color: rgba(0,0,0,0.85); /* Black w/ opacity */
-  /* Use Flexbox for centering when display is 'flex' */
-  align-items: center;
-  justify-content: center;
+    display: none;
+    position: fixed;
+    z-index: 1001;
+    padding: 20px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.85);
+    align-items: center;
+    justify-content: center;
 }
 
-/* Modal Content (image) */
 .modal-content {
-  /* margin: auto; */ /* Removed margin, flex handles centering */
-  display: block; /* Keep display block for img */
-  width: auto; /* Let height determine width */
-  max-width: 90%;
-  max-height: 90vh; /* Adjusted max-height slightly */
-  /* Animation */
-  animation-name: zoom;
-  animation-duration: 0.4s;
+    display: block;
+    width: auto;
+    max-width: 90%;
+    max-height: 90vh;
+    animation: zoom 0.4s;
 }
 
-/* Add Animation */
 @keyframes zoom {
-  from {transform: scale(0.5)}
-  to {transform: scale(1)}
+    from { transform: scale(0.5); }
+    to { transform: scale(1); }
 }
 
-/* The Close Button */
 .close-modal {
-  position: absolute;
-  top: 15px;
-  right: 35px;
-  color: #f1f1f1;
-  font-size: 40px;
-  font-weight: bold;
-  transition: 0.3s;
-  cursor: pointer;
-  line-height: 1; /* Prevent extra height */
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    background: none;
+    border: none;
+    padding: 0;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+    cursor: pointer;
+    line-height: 1;
 }
 
 .close-modal:hover,
-.close-modal:focus {
-  color: #bbb;
-  text-decoration: none;
+.close-modal:focus-visible {
+    color: #bbb;
+    text-decoration: none;
 }
 
-/* Responsive Modal Content */
-@media only screen and (max-width: 700px){
-  .modal-content {
-    max-width: 95%;
-  }
-  .close-modal {
-      top: 10px;
-      right: 25px;
-      font-size: 35px;
-  }
+/* ============================================= */
+/* Spacing & Image Width Utilities               */
+/* ============================================= */
+
+.mb-sm { margin-bottom: 20px; }
+.mb-md { margin-bottom: 30px; }
+.mb-lg { margin-bottom: 50px; }
+
+.img-w-30 { width: 30%; }
+.img-w-33 { width: 33%; }
+.img-w-50 { width: 50%; }
+.img-w-60 { width: 60%; }
+.img-w-66 { width: 66%; }
+
+/* ============================================= */
+/* Responsive Styles (<= 768px)                  */
+/* ============================================= */
+
+@media only screen and (max-width: 768px) {
+    /* Navigation */
+    .navbar {
+        padding: 0.5rem 5%;
+        margin-top: 15px;
+        margin-bottom: 20px;
+        align-items: center;
+    }
+
+    .nav-links ul {
+        position: absolute;
+        background-color: var(--color-bg);
+        top: 100%;
+        right: 0;
+        width: 100%;
+        z-index: 20;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease-out, padding 0.4s ease-out;
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    .nav-links ul.is-open {
+        padding: 10px 0;
+    }
+
+    .nav-links ul li {
+        display: block;
+        margin: 10px 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .hbg-menu {
+        display: block;
+    }
+
+    /* Intro */
+    .intro {
+        padding: 80px 5% 50px;
+        justify-content: flex-start;
+    }
+
+    #intro-text h1 {
+        font-size: 2.5rem;
+    }
+
+    #intro-text h5 {
+        font-size: 1.3rem;
+    }
+
+    /* Info Cards */
+    .section-header h2 {
+        font-size: 2rem;
+    }
+
+    .info-card {
+        width: 90%;
+        margin: 0 5% 30px;
+        position: static;
+        top: auto;
+    }
+
+    .info-cards-container {
+        padding-bottom: 50px;
+    }
+
+    /* YouTube Cards */
+    .yt-effect-card {
+        width: 80%;
+        height: 75%;
+    }
+
+    .yt-effect-card-title {
+        font-size: 1.2rem;
+    }
+
+    .yt-effect-card-description {
+        font-size: 0.9rem;
+    }
+
+    /* Portfolio Cards */
+    #portfolio {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .project-card,
+    .project-card:nth-child(even) {
+        flex-direction: column-reverse;
+        padding-bottom: 30px;
+    }
+
+    .project-card-desc {
+        flex-basis: auto;
+        padding: 30px 5%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .project-card-img-div {
+        flex-basis: auto;
+        width: 100%;
+        padding: 5%;
+    }
+
+    .card-button {
+        align-self: center;
+    }
+
+    .card-title {
+        margin-top: 20px;
+        font-size: 1.5rem;
+    }
+
+    .project-type {
+        justify-content: center;
+    }
+
+    /* Contact */
+    #contact-desc {
+        font-size: 1.3rem;
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+
+    .expand-icon .link-text,
+    .expand-icon:hover .link-text {
+        max-width: 0;
+        opacity: 0;
+        transition: none;
+    }
+
+    /* Detail & License Pages */
+    .portfolio-body,
+    .lic-body {
+        padding: 30px 7%;
+    }
+
+    .portfolio-main-img {
+        width: 100%;
+    }
+
+    .row-pics {
+        flex-direction: column;
+    }
+
+    .row-pics img {
+        width: 100%;
+    }
+
+    /* Modal */
+    .modal-content {
+        max-width: 95%;
+    }
+
+    .close-modal {
+        top: 10px;
+        right: 25px;
+        font-size: 35px;
+    }
 }
