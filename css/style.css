@@ -15,27 +15,129 @@
     font-style: normal;
 }
 
-/* Base body styling */
-body {
-    font-family: "Plus Jakarta Sans", sans-serif;
-    margin: 0;
+/* Base reset and typography */
+*, *:before, *:after {
     box-sizing: border-box;
 }
 
-*, *:before, *:after {
-  box-sizing: inherit;
+body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #212529;
+    background-color: #fff;
+    margin: 0;
 }
+
+h1, h2, h3, h4, h5, h6 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+p, ul, ol {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+a {
+    color: #0d6efd;
+    text-decoration: underline;
+}
+
+img {
+    vertical-align: middle;
+}
+
+b, strong {
+    font-weight: bold;
+}
+
+/* Lightweight layout & component utilities (replacing Bootstrap) */
+.d-flex { display: flex; }
+.flex-column { flex-direction: column; }
+.align-items-center { align-items: center; }
+.justify-content-center { justify-content: center; }
+.rounded-circle { border-radius: 50%; }
+.mt-0 { margin-top: 0; }
+.mt-5 { margin-top: 3rem; }
+
+.alert {
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid transparent;
+    border-radius: 0.25rem;
+}
+
+.alert-secondary {
+    color: #41464b;
+    background-color: #e2e3e5;
+    border-color: #d3d6d8;
+}
+
+.alert-heading {
+    color: inherit;
+}
+
+.table {
+    width: 100%;
+    margin-bottom: 1.5rem;
+    color: #212529;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.table th,
+.table td {
+    padding: 0.6rem 0.75rem;
+    vertical-align: top;
+    text-align: left;
+}
+
+.table-sm th,
+.table-sm td {
+    padding: 0.4rem 0.6rem;
+}
+
+.table-bordered th,
+.table-bordered td {
+    border: 1px solid #dee2e6;
+}
+
+.table-hover tbody tr:hover {
+    filter: brightness(0.97);
+}
+
+.caption-top {
+    caption-side: top;
+}
+
+.table caption {
+    padding: 0.5rem 0;
+    color: #6c757d;
+    text-align: left;
+    font-weight: bold;
+}
+
+.table-light { background-color: #f8f9fa; }
+.table-info { background-color: #cff4fc; }
+.table-warning { background-color: #fff3cd; }
+.table-danger { background-color: #f8d7da; }
+.table-success { background-color: #d1e7dd; }
+.table-secondary { background-color: #e2e3e5; }
 
 /* Header and Navigation Styles */
 .navbar {
+    position: relative;
     margin-top: 2%;
     margin-bottom: 3%;
     display: flex;
     justify-content: space-between;
     /* align-items: center; */ /* Changed from center */
     align-items: baseline; /* FIX: Align items based on text baseline */
-    padding-left: 10%;
-    padding-right: 10%;
+    padding: 0.5rem 10%;
 }
 
 #nav-logo {
