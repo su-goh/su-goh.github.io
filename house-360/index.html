@@ -405,7 +405,7 @@
         <h1>Double-Height Living &amp; Dining · 360°</h1>
         <p>Kuching Tropical Courtyard Residence · 8K (8192×4096) Photo Sphere</p>
       </div>
-      <div class="compass-pill" aria-live="polite">
+      <div class="compass-pill">
         <div class="compass-ring"><div class="compass-needle" id="compass-needle"></div></div>
         <div class="compass-meta">
           <strong id="heading-label">E 090°</strong>
@@ -714,11 +714,13 @@
         pinEls.forEach((el, id) => el.classList.toggle("active", id === hs.id));
       }
 
-      document.getElementById("info-close").addEventListener("click", () => {
+      function closeInfoCard() {
         infoCard.classList.remove("open");
         state.activeHotspotId = null;
         pinEls.forEach((el) => el.classList.remove("active"));
-      });
+      }
+
+      document.getElementById("info-close").addEventListener("click", closeInfoCard);
 
       const activePointers = new Map();
       wrap.addEventListener("pointerdown", (e) => {
@@ -771,7 +773,13 @@
       function endPointer(e) {
         activePointers.delete(e.pointerId);
         if (activePointers.size < 2) state.pinchDist = 0;
-        if (activePointers.size === 0) {
+        if (activePointers.size === 1) {
+          const [remaining] = activePointers.values();
+          state.lastX = remaining.x;
+          state.lastY = remaining.y;
+          state.velYaw = 0;
+          state.velPitch = 0;
+        } else if (activePointers.size === 0) {
           state.dragging = false;
           wrap.classList.remove("dragging");
         }
@@ -822,7 +830,7 @@
         state.targetYaw = state.yaw + shortestAngleDelta(state.yaw, 0);
         state.targetPitch = 0;
         state.targetFov = 72;
-        infoCard.classList.remove("open");
+        closeInfoCard();
       });
       document.getElementById("btn-fs").addEventListener("click", () => {
         if (!document.fullscreenElement) wrap.requestFullscreen?.();
@@ -847,8 +855,12 @@
           document.getElementById("btn-reset").click();
         } else if (k === "f") {
           document.getElementById("btn-fs").click();
+        } else if (k === "+" || k === "=") {
+          state.targetFov = Math.max(32, state.targetFov - 10);
+        } else if (k === "-") {
+          state.targetFov = Math.min(105, state.targetFov + 10);
         } else if (k === "escape") {
-          infoCard.classList.remove("open");
+          closeInfoCard();
         }
       });
       window.addEventListener("keyup", (e) => state.keys.delete(e.key.toLowerCase()));
